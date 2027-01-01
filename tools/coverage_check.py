@@ -54,12 +54,13 @@ def python_coverage():
 
 
 def js_coverage():
-    cmd = ["node", "--test", "--experimental-test-coverage", str(TOOLS / "test_logic.js")]
+    cmd = ["node", "--test", "--test-reporter=tap", "--experimental-test-coverage", str(TOOLS / "test_logic.js")]
     run = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
     row = next((l for l in run.stdout.splitlines() if re.search(r"\blogic\.js\s*\|", l)), None)
     tests = re.search(r"# pass (\d+)", run.stdout)
-    print(f"{'OK' if run.returncode == 0 else 'FAILED'} ({tests.group(1) if tests else 0} JavaScript tests)")
-    if run.returncode or not row:
+    count = int(tests.group(1)) if tests else 0
+    print(f"{'OK' if run.returncode == 0 and count else 'FAILED'} ({count} JavaScript tests)")
+    if run.returncode or not row or not count:
         print(run.stdout[-3000:], run.stderr[-2000:])
         return False, 0.0, "see the output above"
     cells = [c.strip() for c in row.lstrip("# ").split("|")]
