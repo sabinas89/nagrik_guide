@@ -99,7 +99,19 @@ const Logic = (() => {
   // without an official source.
   const isTollFree = n => n.replace(/\D/g, '').startsWith('1800');
 
-  return { esc, isOld, isExternal, isTollFree, here, forLocation, makeDict, translate, otherWords, searchEntries, placeEntry, search, answers, suggest, chooseLang };
+  // The tab named in the address (#problems), or the fallback when it names no tab
+  const tabFromHash = (hash, tabs, fallback) => {
+    const id = (hash || '').replace(/^#/, '');
+    return tabs.includes(id) ? id : fallback;
+  };
+
+  // The tab to move to for a key press on the tab bar, or null for any other key
+  const nextTab = (tabs, current, key) => {
+    const i = tabs.indexOf(current), n = tabs.length;
+    return { ArrowRight: tabs[(i + 1) % n], ArrowLeft: tabs[(i - 1 + n) % n], Home: tabs[0], End: tabs[n - 1] }[key] || null;
+  };
+
+  return { esc, isOld, isExternal, isTollFree, tabFromHash, nextTab, here, forLocation, makeDict, translate, otherWords, searchEntries, placeEntry, search, answers, suggest, chooseLang };
 })();
 
 if (typeof module == 'object') module.exports = Logic;

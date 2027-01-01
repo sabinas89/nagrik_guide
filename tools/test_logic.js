@@ -164,3 +164,22 @@ test('isTollFree labels only 1800 numbers', () => {
   for (const n of ['1800-266-9899', '1800-233-3435', '18002123435']) assert.ok(L.isTollFree(n), n);
   for (const n of ['155304', '1912', '112', '0712-2562668', '022-49150800', '14555']) assert.ok(!L.isTollFree(n), n);
 });
+
+const TABS = ['schemes', 'problems', 'facilities', 'helplines'];
+
+test('tabFromHash picks the tab named in the address', () => {
+  assert.equal(L.tabFromHash('#problems', TABS, 'schemes'), 'problems');
+  assert.equal(L.tabFromHash('helplines', TABS, 'schemes'), 'helplines');
+  assert.equal(L.tabFromHash('#p-roads', TABS, 'schemes'), 'schemes');
+  assert.equal(L.tabFromHash('', TABS, 'schemes'), 'schemes');
+  assert.equal(L.tabFromHash(undefined, TABS, null), null);
+});
+
+test('nextTab moves with arrow keys, Home and End, and wraps around', () => {
+  assert.equal(L.nextTab(TABS, 'schemes', 'ArrowRight'), 'problems');
+  assert.equal(L.nextTab(TABS, 'helplines', 'ArrowRight'), 'schemes');
+  assert.equal(L.nextTab(TABS, 'schemes', 'ArrowLeft'), 'helplines');
+  assert.equal(L.nextTab(TABS, 'problems', 'Home'), 'schemes');
+  assert.equal(L.nextTab(TABS, 'problems', 'End'), 'helplines');
+  assert.equal(L.nextTab(TABS, 'problems', 'Enter'), null);
+});
