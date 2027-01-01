@@ -16,6 +16,8 @@ An independent, non-government website that helps people in Nagpur, India find g
 
 Not now: Astro, a database, logins, other cities, address lookup, an AI update agent.
 
+Location groundwork is in place: schemes have `state` (`ALL` or a state code) and may have `city`; problems have both. The page shows only entries for `CONFIG.LOCATION`. There is no visible state or city selector until a second city's data exists.
+
 ## Commands
 
 ```
@@ -32,8 +34,9 @@ Plain HTML, CSS and JavaScript: no build step and no packages. Python 3.9+ with 
 | Path | What it holds |
 |---|---|
 | `site/index.html` | The page: layout, styles and script |
-| `site/lang.js` | Page text in English, Marathi and Hindi (`ROWS`), and languages per state |
-| `site/config.js` | Report-form link and the number of days before an entry counts as old |
+| `site/lang.js` | Page text in English, Marathi and Hindi (`ROWS`) |
+| `site/config.js` | Report-form link, days before an entry counts as old, and `LOCATION`: the state and city the site shows |
+| `site/data/locations.json` | States (name, languages) and their cities. Every entry's `state` and `city` must be listed here |
 | `site/data/schemes.json` | Schemes |
 | `site/data/grievances.json` | Problems and who handles them |
 | `tools/check.py` | Validates the data and checks links and facts. It only reports and never edits the site |

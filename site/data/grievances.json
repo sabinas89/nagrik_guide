@@ -1,12 +1,10 @@
 {
- "schema_version": "2.0",
- "scope": {
-  "state": "MH",
-  "district": "Nagpur"
- },
+ "schema_version": "2.1",
  "grievances": [
   {
    "id": "roads",
+   "state": "MH",
+   "city": "nagpur",
    "title": {
     "en": "Potholes and roads",
     "mr": "रस्ते आणि खड्डे",
@@ -65,6 +63,8 @@
   },
   {
    "id": "garbage",
+   "state": "MH",
+   "city": "nagpur",
    "title": {
     "en": "Garbage and cleaning",
     "mr": "कचरा आणि स्वच्छता",
@@ -123,6 +123,8 @@
   },
   {
    "id": "lights",
+   "state": "MH",
+   "city": "nagpur",
    "title": {
     "en": "Streetlight not working",
     "mr": "पथदिवा बंद आहे",
@@ -181,6 +183,8 @@
   },
   {
    "id": "drains",
+   "state": "MH",
+   "city": "nagpur",
    "title": {
     "en": "Drains and sewage",
     "mr": "गटार आणि सांडपाणी",
@@ -240,6 +244,8 @@
   },
   {
    "id": "water",
+   "state": "MH",
+   "city": "nagpur",
    "title": {
     "en": "Water supply or water bill",
     "mr": "पाणीपुरवठा किंवा पाणीपट्टी",
@@ -297,6 +303,8 @@
   },
   {
    "id": "power",
+   "state": "MH",
+   "city": "nagpur",
    "title": {
     "en": "Power cut or electricity bill",
     "mr": "वीज खंडित किंवा वीजबिल",
@@ -356,6 +364,8 @@
   },
   {
    "id": "crime",
+   "state": "MH",
+   "city": "nagpur",
    "title": {
     "en": "Crime or safety",
     "mr": "गुन्हा किंवा सुरक्षितता",
@@ -402,6 +412,8 @@
   },
   {
    "id": "fraud",
+   "state": "MH",
+   "city": "nagpur",
    "title": {
     "en": "Online fraud",
     "mr": "ऑनलाइन फसवणूक",
@@ -447,6 +459,8 @@
   },
   {
    "id": "office",
+   "state": "MH",
+   "city": "nagpur",
    "title": {
     "en": "A government office is not helping",
     "mr": "सरकारी कार्यालय मदत करत नाही",
@@ -493,6 +507,8 @@
   },
   {
    "id": "rural",
+   "state": "MH",
+   "city": "nagpur",
    "title": {
     "en": "I live outside the city",
     "mr": "मी शहराबाहेर राहतो/राहते",

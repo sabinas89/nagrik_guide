@@ -27,11 +27,34 @@ def load(root):
     return read("schemes.json", "schemes"), read("grievances.json", "grievances")
 
 
-def validate(schemes, grievances, today=None):
+def load_locations(root):
+    return json.loads((root / "site" / "data" / "locations.json").read_text("utf-8"))["states"]
+
+
+def validate(schemes, grievances, today=None, locations=None):
     today, bad = today or dt.date.today(), []
+    states = load_locations(ROOT) if locations is None else locations
     def text(where, v):
         if not isinstance(v, dict) or any(not str(v.get(l) or "").strip() for l in LANGS):
             bad.append(f"{where}: needs text in English, Marathi and Hindi")
+    for code, st in states.items():
+        text(f"location {code} name", st.get("name"))
+        if not st.get("langs") or any(l not in LANGS for l in st["langs"]):
+            bad.append(f"location {code}: langs must list some of {', '.join(LANGS)}")
+        if not st.get("cities"):
+            bad.append(f"location {code}: needs at least one city")
+        for c, city in (st.get("cities") or {}).items():
+            text(f"location {code}/{c} name", city.get("name"))
+    def place(w, x, national):
+        s, c = x.get("state"), x.get("city")
+        if s == "ALL" and national:
+            if c: bad.append(f"{w}: a scheme for all states cannot name a city")
+        elif s not in states:
+            bad.append(f"{w}: state must be {'ALL or ' if national else ''}one of {', '.join(states)} ({s})")
+        elif c is not None and c not in states[s].get("cities", {}):
+            bad.append(f"{w}: unknown city {c} in {s}")
+        if not national and not c:
+            bad.append(f"{w}: city is missing")
     for kind, items in (("scheme", schemes), ("grievance", grievances)):
         seen = set()
         for x in items:
@@ -39,6 +62,7 @@ def validate(schemes, grievances, today=None):
             if not x.get("id") or x["id"] in seen:
                 bad.append(f"{w}: id is missing or used twice")
             seen.add(x.get("id"))
+            place(w, x, kind == "scheme")
             if not x.get("source"):
                 bad.append(f"{w}: source is missing")
             try:
@@ -124,7 +148,7 @@ def run(root, fetcher=fetch, today=None, pause=1.0):
     state = json.loads(sf.read_text("utf-8")) if sf.exists() else {}
     urgent, review, unknown, ok = [], [], [], 0
     items = [("s-" + x["id"], x) for x in schemes] + [("p-" + x["id"], x) for x in grievances]
-    for m in validate(schemes, grievances, today): urgent.append("Data: " + m)
+    for m in validate(schemes, grievances, today, load_locations(root)): urgent.append("Data: " + m)
     used = {}
     for key, x in items:
         for u in urls(x): used.setdefault(u, []).append(key)
@@ -189,7 +213,7 @@ def run(root, fetcher=fetch, today=None, pause=1.0):
 if __name__ == "__main__":
     a = argparse.ArgumentParser(); a.add_argument("--validate", action="store_true")
     if a.parse_args().validate:
-        s, g = load(ROOT); bad = validate(s, g)
+        s, g = load(ROOT); bad = validate(s, g, locations=load_locations(ROOT))
         print("\n".join(bad) or f"OK: {len(s)} schemes and {len(g)} problems"); sys.exit(bool(bad))
     u, r, k = run(ROOT)
     print(f"Urgent {len(u)}, to review {len(r)}, could not check {len(k)}. See checks/report.md")

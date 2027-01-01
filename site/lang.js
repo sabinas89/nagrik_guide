@@ -1,6 +1,3 @@
-// Languages offered in each state, main language first. Add a state here when the guide grows.
-const STATE_LANGS = { Maharashtra: ['mr', 'hi', 'en'] };
-const STATE = 'Maharashtra';
 // Each row: English, Marathi, Hindi
 const ROWS = [
 ["Many schemes depend on your situation, such as farming, studying or running a business.","अनेक योजना तुमच्या परिस्थितीवर अवलंबून असतात, जसे की शेती, शिक्षण किंवा व्यवसाय.","कई योजनाएँ आपकी स्थिति पर निर्भर करती हैं, जैसे खेती, पढ़ाई या व्यवसाय।"],

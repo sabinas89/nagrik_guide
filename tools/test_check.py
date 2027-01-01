@@ -21,6 +21,22 @@ class T(unittest.TestCase):
         s, g = copy.deepcopy(c.load(c.ROOT))
         s[0]["title"]["mr"] = ""; s[1]["source"] = ""; s[2]["phone"] = "call me"; s[3]["id"] = s[4]["id"]; s[5]["apply"][0] = {"url": "http://x.in", "label": {}}
         self.assertGreaterEqual(len(c.validate(s, g)), 5)
+    def test_locations(self):
+        s, g = copy.deepcopy(c.load(c.ROOT)); loc = c.load_locations(c.ROOT)
+        s[0]["state"] = "XX"; s[1]["state"] = "ALL"; s[1]["city"] = "nagpur"
+        g[0].pop("city"); g[1]["city"] = "pune"; g[2]["state"] = "ALL"
+        bad = c.validate(s, g, locations=loc)
+        for who in (s[0]["id"], s[1]["id"], g[0]["id"], g[1]["id"], g[2]["id"]):
+            self.assertTrue(any(who in m for m in bad), who)
+    def test_second_city_is_accepted(self):
+        s, g = copy.deepcopy(c.load(c.ROOT)); loc = copy.deepcopy(c.load_locations(c.ROOT))
+        loc["MH"]["cities"]["pune"] = {"name": {"en": "Pune", "mr": "पुणे", "hi": "पुणे"}}
+        g[0]["city"] = "pune"
+        self.assertEqual(c.validate(s, g, locations=loc), [])
+    def test_bad_locations_file_is_caught(self):
+        loc = copy.deepcopy(c.load_locations(c.ROOT))
+        loc["MH"]["name"]["hi"] = ""; loc["MH"]["langs"] = ["fr"]
+        self.assertGreaterEqual(len(c.validate(*c.load(c.ROOT), locations=loc)), 2)
     def test_numbers(self):
         n = c.numbers("₹2.5 lakh, 2,50,000, १५०० and 8 Lakh")
         self.assertTrue({250000.0, 1500.0, 800000.0} <= n)

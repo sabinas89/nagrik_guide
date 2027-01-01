@@ -22,6 +22,7 @@ Then open http://localhost:8000. Opening `index.html` directly will not work, be
 | `site/data/grievances.json` | Problems, who handles them and how to reach them |
 | `site/lang.js` | Buttons, headings, hospitals and other page text in three languages |
 | `site/config.js` | Report form link and how soon an entry is marked as old |
+| `site/data/locations.json` | States and cities the site knows. Each scheme has a `state` (`ALL` for national schemes); each problem has a `state` and a `city` |
 
 After you confirm an entry on the official site, set its `checked_on` to that day.
 

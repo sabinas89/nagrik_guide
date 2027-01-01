@@ -86,7 +86,7 @@ summary span{display:block;color:var(--mute);font-size:15px;margin-top:3px}
 <script src="config.js"></script>
 <script src="lang.js"></script>
 <script>
-const run=(S,P)=>{
+const run=(S,P,LS)=>{
 const $=i=>document.getElementById(i),L=(u,t)=>`<a href="https://${u}">${t}</a>`,T=n=>`<a href="tel:${n.replace(/[^\d+]/g,'')}">${n}</a>`;
 const src=x=>`<p class="src">Source: ${esc(x.source)}</p>`+(CONFIG.REPORT_URL?`<p><a href="${CONFIG.REPORT_URL.replace('%ID%',encodeURIComponent(x.id))}">Report wrong information</a></p>`:'');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -102,7 +102,7 @@ $('vl').innerHTML=[['Income, domicile and caste certificates','Apply online or a
 $('nl').innerHTML=[['112','Any emergency'],['108','Ambulance'],['101','Fire'],['1091','Women, police helpline'],['181','Women’s support'],['1098','Children'],['14567','Senior citizens'],['1930','Online fraud'],['0712-2562668','District disaster control room']].map(n=>`<div><a class="${n[0].length>6?'l':''}" href="tel:${n[0].replace('-','')}">${n[0]}</a>${n[1]}</div>`).join('');
 $('seg').innerHTML=[...Array(9)].map((_,i)=>`<path transform="rotate(${i*40} 330 280)" d="M330 270L294 184Q330 158 366 184Z"/>`).join('');
 const D={};for(const [e,m,h] of ROWS)D[e]={mr:m,hi:h};JSON.stringify([S,P],(k,v)=>{if(v&&v.en&&v.mr)D[v.en]=v;return v});
-const LN={mr:'मराठी',hi:'हिन्दी',en:'English'},LS=STATE_LANGS[STATE];let lang='en';const orig=new WeakMap;
+const LN={mr:'मराठी',hi:'हिन्दी',en:'English'};let lang='en';const orig=new WeakMap;
 const t=x=>lang=='en'?x:D[x]?D[x][lang]:x.startsWith('Source: ')?'स्रोत: '+x.slice(8):x;
 // Swap every text node for its translation, remembering the English original
 const tr=root=>{const w=document.createTreeWalker(root,4);let n;while(n=w.nextNode()){if(n.parentElement.closest('style,script,#lg'))continue;if(!orig.has(n))orig.set(n,n.data);const o=orig.get(n),k=o.trim();if(k)n.data=o.replace(k,()=>t(k))}};
@@ -134,5 +134,7 @@ const start=d=>{fit();let v=d?.lang;try{v=v||localStorage.getItem('lang')}catch{
 const h=window.claude?.hot;h?.snapshot?.(()=>({q:$('q').value,g,lang,o:[...document.querySelectorAll('details[open]')].map(x=>x.id)}));
 h?.ready?h.ready(start):start(h?.data);
 };
-Promise.all(['schemes.json','grievances.json'].map(f=>fetch('data/'+f).then(r=>{if(!r.ok)throw Error(f+' '+r.status);return r.json()}))).then(([s,g])=>run(s.schemes,g.grievances)).catch(e=>{console.error(e);const l=(navigator.language||'').slice(0,2),t=ROWS.find(r=>r[0].startsWith('The information did not load'));document.getElementById('fo').textContent=t[l=='hi'?2:l=='mr'?1:0]});
+// Show national schemes, this state's schemes, and this city's problems. CONFIG.LOCATION picks the state and city.
+const here=(x,{state,city})=>(x.state=='ALL'||x.state==state)&&(!x.city||x.city==city);
+Promise.all(['schemes.json','grievances.json','locations.json'].map(f=>fetch('data/'+f).then(r=>{if(!r.ok)throw Error(f+' '+r.status);return r.json()}))).then(([s,g,l])=>{const at=CONFIG.LOCATION,st=l.states[at.state];if(!st||!st.cities[at.city])throw Error('Unknown location '+at.state+'/'+at.city);run(s.schemes.filter(x=>here(x,at)),g.grievances.filter(x=>x.city&&here(x,at)),st.langs)}).catch(e=>{console.error(e);const l=(navigator.language||'').slice(0,2),t=ROWS.find(r=>r[0].startsWith('The information did not load'));document.getElementById('fo').textContent=t[l=='hi'?2:l=='mr'?1:0]});
 </script></body></html>
