@@ -154,3 +154,13 @@ test('chooseLang prefers saved, then browser, then the main language', () => {
   assert.equal(L.chooseLang(null, null, langs), 'mr');
   assert.equal(L.chooseLang('de', null, langs), 'mr');
 });
+
+test('isExternal is true only for links to other websites', () => {
+  for (const h of ['https://nmcnagpur.gov.in', 'http://example.in/x', 'HTTPS://PGPORTAL.GOV.IN']) assert.ok(L.isExternal(h), h);
+  for (const h of ['#schemes', 'tel:155304', 'data/schemes.json', '', null, undefined]) assert.ok(!L.isExternal(h), String(h));
+});
+
+test('isTollFree labels only 1800 numbers', () => {
+  for (const n of ['1800-266-9899', '1800-233-3435', '18002123435']) assert.ok(L.isTollFree(n), n);
+  for (const n of ['155304', '1912', '112', '0712-2562668', '022-49150800', '14555']) assert.ok(!L.isTollFree(n), n);
+});

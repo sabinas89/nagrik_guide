@@ -1,5 +1,7 @@
 // Each row: English, Marathi, Hindi
 const ROWS = [
+["Toll-free","टोल फ्री","टोल-फ़्री"],
+["(opens in a new tab)","(नवीन टॅबमध्ये उघडते)","(नए टैब में खुलता है)"],
 ["Many schemes depend on your situation, such as farming, studying or running a business.","अनेक योजना तुमच्या परिस्थितीवर अवलंबून असतात, जसे की शेती, शिक्षण किंवा व्यवसाय.","कई योजनाएँ आपकी स्थिति पर निर्भर करती हैं, जैसे खेती, पढ़ाई या व्यवसाय।"],
 ["See all schemes by group","सर्व योजना गटानुसार पहा","सभी योजनाएँ समूह के अनुसार देखें"],
 ["Report wrong information","चुकीची माहिती कळवा","ग़लत जानकारी बताएँ"],

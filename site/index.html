@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nagrik Guide</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="claude:search" content="An unofficial guide to public services in Nagpur, India. People answer a few questions to see government schemes that may suit them, then find who handles local problems such as potholes, water or power cuts, with helplines, official links and hospitals. Bright orange page with an illustrated orange branch. Switches between Marathi, Hindi and English. A civic directory or citizen help portal.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Mukta:wght@400;600;700&display=swap">
 <style>
@@ -58,7 +59,8 @@ summary{cursor:pointer;list-style:none;padding:15px 46px 15px 16px;position:rela
 summary::after{content:"";position:absolute;right:20px;top:20px;width:9px;height:9px;border:solid var(--link);border-width:0 3px 3px 0;transform:rotate(45deg)}details[open] summary::after{transform:rotate(225deg);top:25px}
 summary span{display:block;color:var(--mute);font-size:15px;margin-top:3px}
 .bd{padding:0 16px 18px;display:grid;gap:12px}.bd ul{margin:0;padding-left:20px}
-.call{display:flex;flex-wrap:wrap;gap:8px}.call a{background:var(--leaf);color:#fff;text-decoration:none;font-weight:700;border-radius:10px;padding:9px 14px;min-height:44px}
+.call{display:flex;flex-wrap:wrap;gap:8px}.call a{background:var(--leaf);color:#fff;text-decoration:none;font-weight:700;border-radius:10px;padding:9px 14px;min-height:44px}.tf{font-weight:400;font-size:14px;margin-left:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .src{font-size:14px;color:var(--mute)}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0;margin:26px 0 0;padding:0;list-style:none;background:var(--leaf);color:#fff;border-radius:18px;overflow:hidden}
 .steps li{padding:22px;border-right:1px solid #ffffff40;border-bottom:1px solid #ffffff40}.steps p{margin-top:6px}.steps a{color:#ffd08f}
@@ -88,7 +90,7 @@ summary span{display:block;color:var(--mute);font-size:15px;margin-top:3px}
 <script src="logic.js"></script>
 <script>
 const run=(S,P,LS)=>{
-const $=i=>document.getElementById(i),L=(u,t)=>`<a href="https://${u}">${t}</a>`,T=n=>`<a href="tel:${n.replace(/[^\d+]/g,'')}">${n}</a>`;
+const $=i=>document.getElementById(i),L=(u,t)=>`<a href="https://${u}">${t}</a>`,T=n=>`<a href="tel:${n.replace(/[^\d+]/g,'')}">${n}${Logic.isTollFree(n)?'<small class="tf">Toll-free</small>':''}</a>`;
 const src=x=>`<p class="src">Source: ${esc(x.source)}</p>`+(CONFIG.REPORT_URL?`<p><a href="${CONFIG.REPORT_URL.replace('%ID%',encodeURIComponent(x.id))}">Report wrong information</a></p>`:'');
 const esc=Logic.esc;
 const old=x=>Logic.isOld(x.checked_on,CONFIG.STALE_DAYS)?'<p><b>This may be out of date. Confirm on the official site.</b></p>':'';
@@ -106,7 +108,9 @@ const D=Logic.makeDict(ROWS,[S,P]);
 const LN={mr:'मराठी',hi:'हिन्दी',en:'English'};let lang='en';const orig=new WeakMap;
 const t=x=>Logic.translate(D,lang,x);
 // Swap every text node for its translation, remembering the English original
-const tr=root=>{const w=document.createTreeWalker(root,4);let n;while(n=w.nextNode()){if(n.parentElement.closest('style,script,#lg'))continue;if(!orig.has(n))orig.set(n,n.data);const o=orig.get(n),k=o.trim();if(k)n.data=o.replace(k,()=>t(k))}};
+// Links to other websites open in a new tab (Logic.isExternal), with a note for screen readers
+const ext=root=>{for(const a of root.querySelectorAll('a[href]'))if(!a.target&&Logic.isExternal(a.getAttribute('href'))){a.target='_blank';a.rel='noopener noreferrer';a.insertAdjacentHTML('beforeend','<span class="sr"> (opens in a new tab)</span>')}};
+const tr=root=>{ext(root);const w=document.createTreeWalker(root,4);let n;while(n=w.nextNode()){if(n.parentElement.closest('style,script,#lg'))continue;if(!orig.has(n))orig.set(n,n.data);const o=orig.get(n),k=o.trim();if(k)n.data=o.replace(k,()=>t(k))}};
 const setLang=v=>{lang=Logic.chooseLang(v,null,LS);document.documentElement.lang=lang;$('lg').innerHTML=LS.map(x=>`<button lang="${x}" data-l="${x}" aria-pressed="${x==lang}">${LN[x]}</button>`).join('');tr(document.body);$('q').placeholder=t('Try pothole, पाणी, pension')};
 $('lg').onclick=e=>{const b=e.target.closest('button');if(!b)return;setLang(b.dataset.l);find();fit();$('lg').querySelector('[aria-pressed=true]').focus();try{localStorage.setItem('lang',lang)}catch{}};
 const G=['All',...new Set(S.map(s=>s.group.en))];let g='All';

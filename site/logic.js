@@ -92,7 +92,14 @@ const Logic = (() => {
     return langs.includes(v) ? v : langs[0];
   };
 
-  return { esc, isOld, here, forLocation, makeDict, translate, otherWords, searchEntries, placeEntry, search, answers, suggest, chooseLang };
+  // Links to other websites open in a new tab; in-page (#...) and phone (tel:) links do not
+  const isExternal = href => /^https?:\/\//i.test(href || '');
+
+  // 1800 numbers are toll-free under India's numbering plan. Other numbers are not labelled
+  // without an official source.
+  const isTollFree = n => n.replace(/\D/g, '').startsWith('1800');
+
+  return { esc, isOld, isExternal, isTollFree, here, forLocation, makeDict, translate, otherWords, searchEntries, placeEntry, search, answers, suggest, chooseLang };
 })();
 
 if (typeof module == 'object') module.exports = Logic;

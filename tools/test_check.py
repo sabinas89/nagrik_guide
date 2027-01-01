@@ -68,6 +68,15 @@ class T(unittest.TestCase):
         bad = "\n".join(c.validate(s, g, D, loc))
         for part in ("in the future", "must look like", "needs a tag and a note", "unknown status", "minimum age", "at least one city"):
             self.assertIn(part, bad)
+    def test_landline_needs_area_code(self):
+        for p in ("2562668", "256-2668", "49150800", "244919"):
+            self.assertTrue(c.bare_landline(p), p)
+        for p in ("0712-2562668", "022-49150800", "181", "1912", "14555", "155304", "1800-266-9899", "9876543210"):
+            self.assertFalse(c.bare_landline(p), p)
+        s, g = copy.deepcopy(c.load(c.ROOT))
+        s[0]["phone"] = "2562668"; g[0]["phones"] = ["155304", "2560200"]
+        bad = [m for m in c.validate(s, g) if "area (STD) code" in m]
+        self.assertEqual(len(bad), 2); self.assertIn(s[0]["id"], bad[0]); self.assertIn(g[0]["id"], bad[1])
     def test_first_check_without_the_fact(self):
         self.pages[U] = ("pass", "200", U, "Nothing useful here. " * 30)
         _, r, _ = self.go(); self.assertTrue(any("not found on" in x and "first check" in x for x in r))

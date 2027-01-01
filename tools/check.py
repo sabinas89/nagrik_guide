@@ -77,6 +77,8 @@ def validate(schemes, grievances, today=None, locations=None):
             for p in phones:
                 if not re.fullmatch(r"\d[\d-]{2,14}", p):
                     bad.append(f"{w}: phone number looks wrong ({p})")
+                elif bare_landline(p):
+                    bad.append(f"{w}: landline needs its area (STD) code, such as 0712- for Nagpur ({p})")
             text(w + " title", x.get("title"))
             if kind == "grievance":
                 text(w + " authority", x.get("authority"))
@@ -93,6 +95,14 @@ def validate(schemes, grievances, today=None, locations=None):
             if e.get("min_age") and e.get("max_age") and e["min_age"] > e["max_age"]:
                 bad.append(f"{w}: minimum age is above maximum age")
     return bad
+
+
+def bare_landline(p):
+    """True for a local landline without its area code, such as 2562668.
+    Short helplines (181, 155304), toll-free numbers (1800-...), mobiles (10 digits)
+    and numbers that start with an area code (0712-...) are fine."""
+    digits = p.replace("-", "")
+    return 6 <= len(digits) <= 8 and digits[0] not in "01"
 
 
 def urls(x):
