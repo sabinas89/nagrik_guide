@@ -4,7 +4,20 @@ Notes for whoever keeps the site up to date. Visitors should read [README.md](RE
 
 ## Publishing
 
-Every push to `main` is checked first. If a required field, source or translation is missing, or a test fails, the live site stays as it was. Only the `site/` folder is published.
+Every push to `main` is checked first. If a required field, source or translation is missing, or a test fails, the live site stays as it was. GitHub then runs `tools/build.py`, which adds a page for every scheme and problem in English, Marathi and Hindi, plus a sitemap for search engines, and publishes the result.
+
+To see the built site on your computer:
+
+```
+python3 tools/build.py
+python3 -m http.server 8000 --directory _site
+```
+
+A scheme's page address comes from its English title, such as `/en/schemes/ayushman-vay-vandana-card/`. Changing the English title changes the address, so old links to it stop working.
+
+## Search engines
+
+When the domain works, change `SITE_URL` in `site/config.js` to `https://nagrikguide.in/`. Then add the site to [Google Search Console](https://search.google.com/search-console) and [Bing Webmaster Tools](https://www.bing.com/webmasters) (both free) and submit `https://nagrikguide.in/sitemap.xml`. robots.txt only works at the top of a domain, so it takes effect once the site is on nagrikguide.in.
 
 ## Try it on your computer
 

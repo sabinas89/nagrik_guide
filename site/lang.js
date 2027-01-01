@@ -1,5 +1,8 @@
 // Each row: English, Marathi, Hindi
 const ROWS = [
+["Nagrik Guide: schemes, complaints and public services in Nagpur","नागरिक मार्गदर्शक: नागपूरमधील योजना, तक्रारी आणि सार्वजनिक सेवा","नागरिक गाइड: नागपुर में योजनाएँ, शिकायतें और सार्वजनिक सेवाएँ"],
+["Find government schemes that may suit you, see who fixes local problems and reach public services in Nagpur, in Marathi, Hindi and English. An independent guide, not a government website.","तुमच्यासाठी योग्य असू शकतील अशा सरकारी योजना शोधा, स्थानिक समस्या कोण सोडवते ते पहा आणि नागपूरमधील सार्वजनिक सेवांपर्यंत पोहोचा; मराठी, हिंदी आणि इंग्रजीत. हा स्वतंत्र मार्गदर्शक आहे, सरकारी वेबसाइट नाही.","अपने लिए सही हो सकने वाली सरकारी योजनाएँ खोजें, जानें कि स्थानीय समस्याएँ कौन सुलझाता है और नागपुर की सार्वजनिक सेवाओं तक पहुँचें; मराठी, हिंदी और अंग्रेज़ी में। यह एक स्वतंत्र गाइड है, सरकारी वेबसाइट नहीं।"],
+["Last checked:","शेवटची तपासणी:","आख़िरी जाँच:"],
 ["Hospitals and services","रुग्णालये आणि सेवा","अस्पताल और सेवाएँ"],
 ["Search for a problem, place or scheme","समस्या, ठिकाण किंवा योजना शोधा","कोई समस्या, जगह या योजना खोजें"],
 ["Toll-free","टोल फ्री","टोल-फ़्री"],

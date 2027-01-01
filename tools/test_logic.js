@@ -58,7 +58,9 @@ test('forLocation refuses an unknown state or city', () => {
 
 test('makeDict takes rows and every three-language text in the data', () => {
   const D = L.makeDict([['Age', 'वय', 'उम्र']], [{ title: { en: 'Roads', mr: 'रस्ते', hi: 'सड़कें' }, other: { en: 'English only' } }]);
-  assert.deepEqual(D.Age, { mr: 'वय', hi: 'उम्र' });
+  assert.deepEqual(D.Age, { en: 'Age', mr: 'वय', hi: 'उम्र' });
+  assert.equal(D['वय'], D.Age);
+  assert.equal(D['सड़कें'].en, 'Roads');
   assert.equal(D.Roads.hi, 'सड़कें');
   assert.equal(D['English only'], undefined);
 });
@@ -69,6 +71,15 @@ test('translate falls back to English and translates source lines', () => {
   assert.equal(L.translate(D, 'mr', 'Age'), 'वय');
   assert.equal(L.translate(D, 'hi', 'Source: NMC'), 'स्रोत: NMC');
   assert.equal(L.translate(D, 'hi', 'Unknown text'), 'Unknown text');
+});
+
+test('translate works from Marathi or Hindi too, and keeps deliberately empty text', () => {
+  const D = L.makeDict([['Age', 'वय', 'उम्र'], ['for schemes.', '', '']], []);
+  assert.equal(L.translate(D, 'en', 'वय'), 'Age');
+  assert.equal(L.translate(D, 'hi', 'वय'), 'उम्र');
+  assert.equal(L.translate(D, 'mr', 'for schemes.'), '');
+  assert.equal(L.translate(D, 'en', 'स्रोत: NMC'), 'Source: NMC');
+  assert.equal(L.translate(D, 'en', 'Source: NMC'), 'Source: NMC');
 });
 
 test('otherWords adds translations and extra words for search', () => {
@@ -153,6 +164,8 @@ test('chooseLang prefers saved, then browser, then the main language', () => {
   assert.equal(L.chooseLang(null, ['fr-FR'], langs), 'mr');
   assert.equal(L.chooseLang(null, null, langs), 'mr');
   assert.equal(L.chooseLang('de', null, langs), 'mr');
+  assert.equal(L.chooseLang('hi', ['en-IN'], langs, 'mr'), 'mr');   // the page's own language wins
+  assert.equal(L.chooseLang('hi', null, langs, undefined), 'hi');
 });
 
 test('isExternal is true only for links to other websites', () => {

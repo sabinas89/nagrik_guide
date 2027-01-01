@@ -1,0 +1,27 @@
+/* Style for the pages tools/build.py makes for each scheme and problem. Same colours as index.html. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d130c);--ink:light-dark(#2b1608,#fbeee2);--soft:light-dark(#fff0dc,#2f1f13);--line:light-dark(#eccfa9,#59402b);--mute:light-dark(#6b4c35,#d0b299);--or:light-dark(#ff9320,#c85c00);--link:light-dark(#a33c00,#ffb066);--leaf:light-dark(#17552f,#1b4a2c)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,"Noto Sans Devanagari",system-ui,sans-serif}
+h1,h2{font-family:"Baloo 2",Mukta,sans-serif;line-height:1.15;margin:0}
+:is(:lang(mr),:lang(hi)) :is(h1,h2,.big){line-height:1.3}
+h1{font-size:clamp(32px,6vw,46px)}h2{font-size:22px;margin-top:26px}
+p{margin:0;max-width:66ch}a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.pad,.band{padding-inline:max(16px,calc((100vw - 860px)/2),5vw)}
+.top{background:var(--or);display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;padding-block:16px}
+.top .home{font:700 26px "Baloo 2",sans-serif;color:var(--ink);text-decoration:none}
+.langs{display:flex;gap:6px}.langs a{color:var(--ink);font-weight:700;padding:8px 12px;border:2px solid var(--ink);border-radius:10px;text-decoration:none;min-height:44px}
+.langs [aria-current]{background:var(--ink);color:var(--bg)}
+.un{background:var(--ink);color:var(--bg);font-size:15px;padding-block:10px}.un p{max-width:none}
+main{padding-block:28px 48px;display:grid;gap:12px}
+.crumb{font-weight:600}.group{color:var(--mute)}
+.tag{display:inline-block;justify-self:start;background:#8f1d14;color:#fff;border-radius:6px;padding:1px 8px;font-size:15px;font-weight:700}
+.big{font:700 25px/1.2 "Baloo 2",sans-serif;color:var(--link)}
+ul{margin:0;padding-left:22px}
+.call{display:flex;flex-wrap:wrap;gap:8px}.call a{background:var(--leaf);color:#fff;text-decoration:none;font-weight:700;border-radius:10px;padding:9px 14px;min-height:44px}
+.tf{font-weight:400;font-size:14px;margin-left:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.src{font-size:14px;color:var(--mute)}.note{color:var(--mute)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin:8px 0 0;padding:0;list-style:none;background:var(--leaf);color:#fff;border-radius:16px;overflow:hidden}
+.steps li{padding:18px;border-right:1px solid #ffffff40;border-bottom:1px solid #ffffff40}.steps h3{margin:0;font-size:19px}.steps p{margin-top:6px}.steps a{color:#ffd08f}
+footer{background:var(--or);padding-block:28px}footer h3{margin:0 0 8px}footer p+p{margin-top:10px}

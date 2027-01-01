@@ -3,9 +3,9 @@
 
   python3 tools/coverage_check.py
 
-Python: runs tools/test_*.py under the standard library's trace module and measures tools/check.py.
+Python: runs tools/test_*.py under the standard library's trace module and measures tools/check.py and tools/build.py.
 JavaScript: runs tools/test_logic.js with Node's built-in test runner and measures site/logic.js.
-Exits with 1 if any test fails or either file is below MINIMUM percent.
+Exits with 1 if any test fails or any measured file is below MINIMUM percent.
 A line ending in "# pragma: no cover" is left out, with the lines indented under it.
 """
 import io, re, subprocess, sys, trace, unittest
@@ -45,12 +45,13 @@ def python_coverage():
     tracer = trace.Trace(count=1, trace=0, ignoredirs=[sys.prefix, sys.exec_prefix])
     result = tracer.runfunc(tests)
     print(out.getvalue().strip().splitlines()[-1], f"({result.testsRun} Python tests)")
-    target = TOOLS / "check.py"
-    ran = {n for (f, n) in tracer.results().counts if Path(f).resolve() == target}
-    code = executable_lines(target)
-    missed = sorted(code - ran)
-    pct = 100 * len(code & ran) / len(code)
-    return result.wasSuccessful(), pct, missed
+    counts, files = tracer.results().counts, {}
+    for name in ("check.py", "build.py"):
+        target = TOOLS / name
+        ran = {n for (f, n) in counts if Path(f).resolve() == target}
+        code = executable_lines(target)
+        files["tools/" + name] = (100 * len(code & ran) / len(code), sorted(code - ran))
+    return result.wasSuccessful(), files
 
 
 def js_coverage():
@@ -68,12 +69,13 @@ def js_coverage():
 
 
 def main():
-    ok_py, pct_py, miss_py = python_coverage()
+    ok_py, files = python_coverage()
     ok_js, pct_js, miss_js = js_coverage()
+    files["site/logic.js"] = (pct_js, miss_js)
     print(f"\n{'File':<18} Lines covered")
-    print(f"{'tools/check.py':<18} {pct_py:5.1f}%" + (f"   missed lines: {miss_py}" if miss_py else ""))
-    print(f"{'site/logic.js':<18} {pct_js:5.1f}%" + (f"   missed lines: {miss_js}" if miss_js else ""))
-    good = ok_py and ok_js and pct_py >= MINIMUM and pct_js >= MINIMUM
+    for name, (pct, missed) in files.items():
+        print(f"{name:<18} {pct:5.1f}%" + (f"   missed lines: {missed}" if missed else ""))
+    good = ok_py and ok_js and all(pct >= MINIMUM for pct, _ in files.values())
     print(f"\n{'Passed' if good else 'FAILED'}: tests must pass and each file needs at least {MINIMUM:g}%.")
     return 0 if good else 1
 

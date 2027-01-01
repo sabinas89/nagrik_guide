@@ -24,17 +24,23 @@ const Logic = (() => {
     };
   };
 
-  // English text -> {mr, hi}, from lang.js rows and from every {en, mr, hi} in the data
+  // Text in any language -> {en, mr, hi}, from lang.js rows and every {en, mr, hi} in the data.
+  // Keyed by all three, so a page first drawn in Marathi or Hindi can still switch back to English.
   const makeDict = (rows, data) => {
-    const D = {};
-    for (const [e, m, h] of rows) D[e] = { mr: m, hi: h };
-    JSON.stringify(data, (k, v) => { if (v && v.en && v.mr) D[v.en] = v; return v; });
+    const D = {}, add = v => { for (const l of ['en', 'mr', 'hi']) if (v[l]) D[v[l]] = v; };
+    for (const [en, mr, hi] of rows) add({ en, mr, hi });
+    JSON.stringify(data, (k, v) => { if (v && v.en && v.mr) add(v); return v; });
     return D;
   };
 
-  // The text in the chosen language, or the English if there is no translation
-  const translate = (D, lang, x) =>
-    lang == 'en' ? x : D[x] ? D[x][lang] : x.startsWith('Source: ') ? 'स्रोत: ' + x.slice(8) : x;
+  // The text in the chosen language; unknown text stays as it is
+  const translate = (D, lang, x) => {
+    const e = D[x];
+    if (e && e[lang] != null) return e[lang];
+    if (lang != 'en' && x.startsWith('Source: ')) return 'स्रोत: ' + x.slice(8);
+    if (lang == 'en' && x.startsWith('स्रोत: ')) return 'Source: ' + x.slice(7);
+    return x;
+  };
 
   // Marathi and Hindi words added to an entry's search text
   const otherWords = (D, ...texts) =>
@@ -86,9 +92,10 @@ const Logic = (() => {
     }).sort((x, y) => (x.status.value == 'closed_to_new') - (y.status.value == 'closed_to_new'));
   };
 
-  // The language to show: the saved one, else the browser's, else the state's main language
-  const chooseLang = (saved, browserLangs, langs) => {
-    const v = saved || (browserLangs || []).map(x => x.slice(0, 2)).find(x => langs.includes(x)) || langs[0];
+  // The language to show: the page's own (from its address, such as /mr/), else the saved one,
+  // else the browser's, else the state's main language
+  const chooseLang = (saved, browserLangs, langs, pageLang) => {
+    const v = pageLang || saved || (browserLangs || []).map(x => x.slice(0, 2)).find(x => langs.includes(x)) || langs[0];
     return langs.includes(v) ? v : langs[0];
   };
 

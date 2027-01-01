@@ -2,6 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nagrik Guide</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('loading')</script>
 <meta name="claude:search" content="An unofficial guide to public services in Nagpur, India. People answer a few questions to see government schemes that may suit them, then find who handles local problems such as potholes, water or power cuts, with helplines, official links and hospitals. Bright orange page with an illustrated orange branch. Switches between Marathi, Hindi and English. A civic directory or citizen help portal.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Mukta:wght@400;600;700&display=swap">
 <style>
@@ -52,7 +53,7 @@ button,summary,input,a{-webkit-tap-highlight-color:transparent}:focus-visible{ou
 .tabs{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:8px max(16px,calc((100vw - 1180px)/2),5vw);background:var(--bg);border-bottom:2px solid var(--ink)}
 .tabs button{font:700 17px/1.2 Mukta,"Noto Sans Devanagari",sans-serif;min-height:48px;padding:6px 10px;border:1.5px solid var(--ink);border-radius:10px;background:transparent;color:var(--ink);cursor:pointer}
 .tabs [aria-selected=true]{background:var(--ink);color:var(--bg)}
-html{scroll-padding-top:84px}[role=tabpanel][hidden]{display:none}
+html{scroll-padding-top:84px}[role=tabpanel][hidden],.loading [role=tabpanel]:not(#schemes){display:none}
 @media(max-width:640px){.tabs{grid-template-columns:1fr 1fr}html{scroll-padding-top:136px}}
 </style>
 <div class="tabs" id="tabs" role="tablist"><button role="tab" id="t-schemes" aria-controls="schemes" aria-selected="true">Schemes</button><button role="tab" id="t-problems" aria-controls="problems" aria-selected="false" tabindex="-1">Report a problem</button><button role="tab" id="t-facilities" aria-controls="facilities" aria-selected="false" tabindex="-1">Hospitals and services</button><button role="tab" id="t-helplines" aria-controls="helplines" aria-selected="false" tabindex="-1">Helplines</button></div>
@@ -77,17 +78,18 @@ summary span{display:block;color:var(--mute);font-size:15px;margin-top:3px}
 <div id="fo" aria-live="polite"></div><p class="pv">Your answers stay on this device and are not saved.</p></form>
 <h2>Find a scheme</h2><p class="lead">Widely used schemes, not a full list. Rules change, so confirm on the official site before you apply.</p><div class="chips" id="fl" role="group" aria-label="Who is it for"></div><div class="grid" id="sl"></div><p style="margin-top:22px">For everything else, use <a href="https://www.myscheme.gov.in">myScheme</a>, the government’s scheme finder.</p></section>
 
-<section class="band" id="problems" role="tabpanel" aria-labelledby="t-problems" hidden><h2>Report a problem</h2><p class="lead">These cover Nagpur city. Outside the city limits, see “I live outside the city”.</p><div class="grid" id="pl"></div>
+<section class="band" id="problems" role="tabpanel" aria-labelledby="t-problems"><h2>Report a problem</h2><p class="lead">These cover Nagpur city. Outside the city limits, see “I live outside the city”.</p><div class="grid" id="pl"></div>
 <ol class="steps"><li><h3>Start with the local body</h3><p>File with the office shown above. Save the complaint number and take a dated photo.</p></li><li><h3>Go to the state</h3><p>If it is ignored or closed without action, file on <a href="https://aaplesarkar.maharashtra.gov.in">Aaple Sarkar</a> and quote your first complaint number.</p></li><li><h3>Use the national portal</h3><p>Still stuck? File on <a href="https://pgportal.gov.in">CPGRAMS</a>. You can appeal there if you disagree with the reply.</p></li></ol></section>
 
 
 
-<style>.rows{margin-top:20px;border-top:2px solid var(--ink)}.rows>div{display:grid;grid-template-columns:1.3fr 1.5fr 1fr;gap:4px 22px;padding:14px 0;border-bottom:1px solid var(--line)}.rows b{font-size:18px}.rows .n{font-weight:700}@media(max-width:640px){.rows>div{grid-template-columns:minmax(0,1fr)}}</style>
-<section class="band soft" id="facilities" role="tabpanel" aria-labelledby="t-facilities" hidden><h2>Public hospitals</h2><div class="rows" id="hl"></div>
+<style>.dir{padding-block:28px 8px}.dir ul{columns:2 260px;margin:6px 0 22px;padding-left:20px}.dir li{break-inside:avoid;padding:3px 0}
+.rows{margin-top:20px;border-top:2px solid var(--ink)}.rows>div{display:grid;grid-template-columns:1.3fr 1.5fr 1fr;gap:4px 22px;padding:14px 0;border-bottom:1px solid var(--line)}.rows b{font-size:18px}.rows .n{font-weight:700}@media(max-width:640px){.rows>div{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band soft" id="facilities" role="tabpanel" aria-labelledby="t-facilities"><h2>Public hospitals</h2><div class="rows" id="hl"></div>
 <h2 style="margin-top:52px">Documents and services</h2><div class="rows" id="vl"></div></section>
 
 <style>.help{background:var(--leaf);color:#fff}.nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px 18px;margin-top:24px}.nums a{display:block;color:#fff;text-decoration:none;font:700 34px/1.1 "Baloo 2",sans-serif}.nums .l{font-size:21px;line-height:1.6}footer{background:var(--or)}footer a{color:var(--ink)}footer p+p{margin-top:10px}</style>
-<section class="band help" id="helplines" role="tabpanel" aria-labelledby="t-helplines" hidden><h2>Emergency and helplines</h2><div class="nums" id="nl"></div></section>
+<section class="band help" id="helplines" role="tabpanel" aria-labelledby="t-helplines"><h2>Emergency and helplines</h2><div class="nums" id="nl"></div></section>
 </main>
 <footer class="band"><h3>About this guide</h3><p style="margin-top:8px">Phone numbers come from the district administration, police and service providers where available, and from news reports for the municipal helpline. Each entry names its source. If a number fails, use the official website.</p><p>Eligibility here is a summary. The department that runs the scheme makes the final decision. Applying for these schemes on official portals does not need an agent.</p></footer>
 
@@ -95,6 +97,8 @@ summary span{display:block;color:var(--mute);font-size:15px;margin-top:3px}
 <script src="lang.js"></script>
 <script src="logic.js"></script>
 <script>
+// data-root: path back to the site's top folder; data-lang: the language of this address (/mr/...)
+const HTML=document.documentElement,RT=HTML.dataset.root||'',PAGE_LANG=HTML.dataset.lang;
 const run=(S,P,LS)=>{
 const $=i=>document.getElementById(i),L=(u,t)=>`<a href="https://${u}">${t}</a>`,T=n=>`<a href="tel:${n.replace(/[^\d+]/g,'')}">${n}${Logic.isTollFree(n)?'<small class="tf">Toll-free</small>':''}</a>`;
 const src=x=>`<p class="src">Source: ${esc(x.source)}</p>`+(CONFIG.REPORT_URL?`<p><a href="${CONFIG.REPORT_URL.replace('%ID%',encodeURIComponent(x.id))}">Report wrong information</a></p>`:'');
@@ -117,8 +121,8 @@ const t=x=>Logic.translate(D,lang,x);
 // Links to other websites open in a new tab (Logic.isExternal), with a note for screen readers
 const ext=root=>{for(const a of root.querySelectorAll('a[href]'))if(!a.target&&Logic.isExternal(a.getAttribute('href'))){a.target='_blank';a.rel='noopener noreferrer';a.insertAdjacentHTML('beforeend','<span class="sr"> (opens in a new tab)</span>')}};
 const tr=root=>{ext(root);const w=document.createTreeWalker(root,4);let n;while(n=w.nextNode()){if(n.parentElement.closest('style,script,#lg'))continue;if(!orig.has(n))orig.set(n,n.data);const o=orig.get(n),k=o.trim();if(k)n.data=o.replace(k,()=>t(k))}};
-const setLang=v=>{lang=Logic.chooseLang(v,null,LS);document.documentElement.lang=lang;$('lg').innerHTML=LS.map(x=>`<button lang="${x}" data-l="${x}" aria-pressed="${x==lang}">${LN[x]}</button>`).join('');tr(document.body);$('q').placeholder=t('Try pothole, पाणी, pension')};
-$('lg').onclick=e=>{const b=e.target.closest('button');if(!b)return;setLang(b.dataset.l);find();fit();$('lg').querySelector('[aria-pressed=true]').focus();try{localStorage.setItem('lang',lang)}catch{}};
+const setLang=(v,chosen)=>{lang=Logic.chooseLang(v,null,LS);if(chosen&&PAGE_LANG)history.replaceState(null,'',RT+lang+'/'+location.hash);document.documentElement.lang=lang;$('lg').innerHTML=LS.map(x=>`<button lang="${x}" data-l="${x}" aria-pressed="${x==lang}">${LN[x]}</button>`).join('');tr(document.body);$('q').placeholder=t('Try pothole, पाणी, pension')};
+$('lg').onclick=e=>{const b=e.target.closest('button');if(!b)return;setLang(b.dataset.l,true);find();fit();$('lg').querySelector('[aria-pressed=true]').focus();try{localStorage.setItem('lang',lang)}catch{}};
 const G=['All',...new Set(S.map(s=>s.group.en))];let g='All';
 const filt=v=>{g=v;$('fl').innerHTML=G.map(x=>`<button aria-pressed="${x==g}">${x}</button>`).join('');tr($('fl'));for(const d of $('sl').children)d.hidden=g!='All'&&d.dataset.g!=g};
 $('fl').onclick=e=>{const b=e.target.closest('button');if(b){const i=[...$('fl').children].indexOf(b);filt(G[i]);$('fl').children[i].focus()}};
@@ -139,10 +143,10 @@ const fit=()=>{const A=Logic.answers($('fa').value,$('fg').value,$('fr').value),
 $('fo').innerHTML=!ok?'<p>Enter an age from 0 to 120.</p>':W.length?'<b>Worth checking</b>'+W.map(x=>`<button type="button" data-i="s-${x.id}">${esc(x.title.en)}<small>${esc(x.status.value=='closed_to_new'?x.status.tag.en:x.benefit.en)}</small></button>`).join('')+'<p class="pv">These are suggestions, not proof that you qualify. Open each one to see the full conditions.</p><p class="pv">Many schemes depend on your situation, such as farming, studying or running a business. <a href="#fl">See all schemes by group</a></p>':'<p>Answer any question to see schemes. You can skip the rest.</p>'+(A.any?'<p class="pv">Many schemes depend on your situation, such as farming, studying or running a business. <a href="#fl">See all schemes by group</a></p>':'');tr($('fo'))};
 $('ff').oninput=fit;$('ff').onsubmit=e=>e.preventDefault();$('fo').onclick=e=>{const b=e.target.closest('button');if(b)openCard(b.dataset.i)};
 $('hits').onclick=e=>{const b=e.target.closest('button');if(!b)return;openCard(b.dataset.i)};
-const start=d=>{showTab(Logic.tabFromHash(location.hash,TABS,d?.tab||'schemes'));fit();let v=d?.lang;try{v=v||localStorage.getItem('lang')}catch{}setLang(Logic.chooseLang(v,navigator.languages,LS));filt(d?.g||'All');if(d?.q){$('q').value=d.q;find()}(d?.o||['p-roads','s-vay']).forEach(i=>{if($(i))$(i).open=true})};
+const start=d=>{showTab(Logic.tabFromHash(location.hash,TABS,d?.tab||'schemes'));fit();let v=d?.lang;try{v=v||localStorage.getItem('lang')}catch{}setLang(Logic.chooseLang(v,navigator.languages,LS,PAGE_LANG));HTML.classList.remove('loading');filt(d?.g||'All');if(d?.q){$('q').value=d.q;find()}(d?.o||['p-roads','s-vay']).forEach(i=>{if($(i))$(i).open=true})};
 const h=window.claude?.hot;h?.snapshot?.(()=>({q:$('q').value,g,lang,tab,o:[...document.querySelectorAll('details[open]')].map(x=>x.id)}));
 h?.ready?h.ready(start):start(h?.data);
 };
 // Show national schemes, this state's schemes, and this city's problems. CONFIG.LOCATION picks the state and city.
-Promise.all(['schemes.json','grievances.json','locations.json'].map(f=>fetch('data/'+f).then(r=>{if(!r.ok)throw Error(f+' '+r.status);return r.json()}))).then(([s,g,l])=>{const {S,P,langs}=Logic.forLocation(s.schemes,g.grievances,l,CONFIG.LOCATION);run(S,P,langs)}).catch(e=>{console.error(e);const l=(navigator.language||'').slice(0,2),t=ROWS.find(r=>r[0].startsWith('The information did not load'));document.getElementById('fo').textContent=t[l=='hi'?2:l=='mr'?1:0]});
+Promise.all(['schemes.json','grievances.json','locations.json'].map(f=>fetch(RT+'data/'+f).then(r=>{if(!r.ok)throw Error(f+' '+r.status);return r.json()}))).then(([s,g,l])=>{const {S,P,langs}=Logic.forLocation(s.schemes,g.grievances,l,CONFIG.LOCATION);run(S,P,langs)}).catch(e=>{console.error(e);document.documentElement.classList.remove('loading');const l=(navigator.language||'').slice(0,2),t=ROWS.find(r=>r[0].startsWith('The information did not load'));document.getElementById('fo').textContent=t[l=='hi'?2:l=='mr'?1:0]});
 </script></body></html>

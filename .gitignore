@@ -1,6 +1,9 @@
 # Link-check results: kept on your computer, compared between runs, never published
 checks/
 
+# The built site (python3 tools/build.py); GitHub builds its own copy
+_site/
+
 # Python
 __pycache__/
 *.pyc
