@@ -1,0 +1,98 @@
+// The page's decisions, kept apart from the code that draws the page so they can be tested
+// (tools/test_logic.js). Nothing here reads or writes the page, storage or the network.
+const Logic = (() => {
+  const DAY = 864e5;
+
+  // Make text safe to put inside HTML
+  const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+
+  // True when an entry was last confirmed more than staleDays ago
+  const isOld = (checkedOn, staleDays, now = Date.now()) =>
+    now - new Date(checkedOn + 'T00:00:00') > staleDays * DAY;
+
+  // An entry belongs here if it is national or for this state, and names no city or this city
+  const here = (x, { state, city }) => (x.state == 'ALL' || x.state == state) && (!x.city || x.city == city);
+
+  // Pick the schemes, problems and languages for the chosen state and city
+  const forLocation = (schemes, grievances, locations, at) => {
+    const st = locations.states[at.state];
+    if (!st || !st.cities[at.city]) throw Error('Unknown location ' + at.state + '/' + at.city);
+    return {
+      S: schemes.filter(x => here(x, at)),
+      P: grievances.filter(x => x.city && here(x, at)),
+      langs: st.langs
+    };
+  };
+
+  // English text -> {mr, hi}, from lang.js rows and from every {en, mr, hi} in the data
+  const makeDict = (rows, data) => {
+    const D = {};
+    for (const [e, m, h] of rows) D[e] = { mr: m, hi: h };
+    JSON.stringify(data, (k, v) => { if (v && v.en && v.mr) D[v.en] = v; return v; });
+    return D;
+  };
+
+  // The text in the chosen language, or the English if there is no translation
+  const translate = (D, lang, x) =>
+    lang == 'en' ? x : D[x] ? D[x][lang] : x.startsWith('Source: ') ? 'स्रोत: ' + x.slice(8) : x;
+
+  // Marathi and Hindi words added to an entry's search text
+  const otherWords = (D, ...texts) =>
+    texts.map(x => D[x] ? D[x].mr + ' ' + D[x].hi : '').join(' ') +
+    (texts[0] == 'Potholes and roads' ? ' खड्डा गड्ढा' : '') +
+    (/pension|Niradhar/.test(texts[0]) ? ' पेन्शन पेंशन' : '');
+
+  const every = o => Object.values(o).join(' ');
+
+  // Search entries for problems and schemes: [id, title, kind, text to search]
+  const searchEntries = (S, P, D) => [
+    ...P.map(p => ['p-' + p.id, p.title.en, 'Problem',
+      [every(p.title), every(p.authority), p.keywords, otherWords(D, p.title.en, '')].join(' ')]),
+    ...S.map(s => ['s-' + s.id, s.title.en, 'Scheme',
+      [every(s.title), every(s.group), every(s.who), s.keywords, otherWords(D, s.title.en, '')].join(' ')])
+  ];
+
+  // Search entry for a hospital or service row
+  const placeEntry = (id, name, detail, isHospital, D) =>
+    [id, name, 'Place or service',
+      name + ' ' + detail + ' ' + otherWords(D, name, detail) +
+      (isHospital ? ' hospital doctor रुग्णालय दवाखाना अस्पताल' : '')];
+
+  // Entries that contain every word of the query, at most six; words is empty for a blank query
+  const search = (entries, query) => {
+    const words = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    const hits = words.length ? entries.filter(x => words.every(w => x[3].toLowerCase().includes(w))).slice(0, 6) : [];
+    return { words, hits };
+  };
+
+  // Read the finder's three answers. ok is false for an age outside 0 to 120.
+  const answers = (ageText, gender, card) => {
+    const age = ageText === '' ? null : +ageText;
+    return { age, gender, card, ok: age === null || (age >= 0 && age <= 120), any: age !== null || !!gender || !!card };
+  };
+
+  // Schemes that age, gender and ration card alone can match and that the answers do not rule out.
+  // Schemes that depend on the person's situation (finder.ticks) are left to the group filter.
+  // Schemes closed to new applications come last.
+  const suggest = (S, a) => {
+    if (!a.ok || !a.any) return [];
+    return S.filter(x => {
+      const e = x.eligibility, f = x.finder;
+      if (f.ticks.length) return false;
+      if (f.ask.includes('age') && a.age === null || f.ask.includes('gender') && !a.gender) return false;
+      if (a.age !== null && (e.min_age && a.age < e.min_age || e.max_age && a.age > e.max_age)) return false;
+      if (e.gender && a.gender && a.gender != e.gender) return false;
+      return !(a.card && e.ration_card_not?.includes(a.card));
+    }).sort((x, y) => (x.status.value == 'closed_to_new') - (y.status.value == 'closed_to_new'));
+  };
+
+  // The language to show: the saved one, else the browser's, else the state's main language
+  const chooseLang = (saved, browserLangs, langs) => {
+    const v = saved || (browserLangs || []).map(x => x.slice(0, 2)).find(x => langs.includes(x)) || langs[0];
+    return langs.includes(v) ? v : langs[0];
+  };
+
+  return { esc, isOld, here, forLocation, makeDict, translate, otherWords, searchEntries, placeEntry, search, answers, suggest, chooseLang };
+})();
+
+if (typeof module == 'object') module.exports = Logic;

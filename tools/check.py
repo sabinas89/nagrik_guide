@@ -210,10 +210,16 @@ def run(root, fetcher=fetch, today=None, pause=1.0):
     return urgent, review, unknown
 
 
-if __name__ == "__main__":
+def main(argv=None, root=ROOT, fetcher=fetch):
+    """Returns the exit code: 1 when --validate finds a problem, otherwise 0."""
     a = argparse.ArgumentParser(); a.add_argument("--validate", action="store_true")
-    if a.parse_args().validate:
-        s, g = load(ROOT); bad = validate(s, g, locations=load_locations(ROOT))
-        print("\n".join(bad) or f"OK: {len(s)} schemes and {len(g)} problems"); sys.exit(bool(bad))
-    u, r, k = run(ROOT)
+    if a.parse_args(argv).validate:
+        s, g = load(root); bad = validate(s, g, locations=load_locations(root))
+        print("\n".join(bad) or f"OK: {len(s)} schemes and {len(g)} problems"); return int(bool(bad))
+    u, r, k = run(root, fetcher)
     print(f"Urgent {len(u)}, to review {len(r)}, could not check {len(k)}. See checks/report.md")
+    return 0
+
+
+if __name__ == "__main__":  # pragma: no cover
+    sys.exit(main())

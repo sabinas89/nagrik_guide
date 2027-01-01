@@ -22,12 +22,16 @@ Location groundwork is in place: schemes have `state` (`ALL` or a state code) an
 
 ```
 python3 tools/check.py --validate                          # check the data, offline
-python3 -m unittest discover -s tools -p "test_*.py"       # run the tests
+python3 tools/coverage_check.py                            # all tests, plus coverage (must stay at or above 95%)
+python3 -m unittest discover -s tools -p "test_*.py"       # Python tests only
+node --test tools/test_logic.js                            # JavaScript tests only
 python3 -m http.server 8000 --directory site               # view at http://localhost:8000
 python3 tools/check.py                                     # links and facts; writes checks/report.md, run from India
 ```
 
-Plain HTML, CSS and JavaScript: no build step and no packages. Python 3.9+ with the standard library only.
+Plain HTML, CSS and JavaScript: no build step and no packages. Python 3.9+ with the standard library only; Node 20+ only for tests, with its built-in test runner.
+
+Tests: keep line coverage of `tools/check.py` and `site/logic.js` at 95% or more. Put page decisions (what to show, match or translate) in `site/logic.js` with tests, and keep `index.html` to drawing the page.
 
 ## Files
 
@@ -35,12 +39,15 @@ Plain HTML, CSS and JavaScript: no build step and no packages. Python 3.9+ with 
 |---|---|
 | `site/index.html` | The page: layout, styles and script |
 | `site/lang.js` | Page text in English, Marathi and Hindi (`ROWS`) |
+| `site/logic.js` | The page's decisions: location filter, finder matching, search, translation lookup. No page, storage or network access |
 | `site/config.js` | Report-form link, days before an entry counts as old, and `LOCATION`: the state and city the site shows |
 | `site/data/locations.json` | States (name, languages) and their cities. Every entry's `state` and `city` must be listed here |
 | `site/data/schemes.json` | Schemes |
 | `site/data/grievances.json` | Problems and who handles them |
 | `tools/check.py` | Validates the data and checks links and facts. It only reports and never edits the site |
 | `tools/test_check.py` | Tests for the checker |
+| `tools/test_logic.js` | Tests for `site/logic.js` |
+| `tools/coverage_check.py` | Runs all tests and fails below 95% line coverage, using only built-in tools |
 | `.github/workflows/deploy.yml` | Validates and tests every push; publishes `site/` to Pages from `main` |
 | `checks/` | Local results of link checks; not committed |
 | `README.md` | For visitors: what the site is for. Keep technical details out of it |

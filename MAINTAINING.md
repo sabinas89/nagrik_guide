@@ -14,6 +14,14 @@ python3 -m http.server 8000 --directory site
 
 Then open http://localhost:8000. Opening `index.html` directly will not work, because browsers block it from loading the data files.
 
+## Run the tests
+
+```
+python3 tools/coverage_check.py
+```
+
+It runs every test and fails if `tools/check.py` or `site/logic.js` has less than 95% of its lines tested. GitHub runs the same command on every push. It needs Python 3.9+ and Node 20+, with nothing to install.
+
 ## Change the content
 
 | File | What it holds |
