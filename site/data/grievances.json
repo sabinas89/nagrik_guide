@@ -1,0 +1,552 @@
+{
+ "schema_version": "2.0",
+ "scope": {
+  "state": "MH",
+  "district": "Nagpur"
+ },
+ "grievances": [
+  {
+   "id": "roads",
+   "title": {
+    "en": "Potholes and roads",
+    "mr": "रस्ते आणि खड्डे",
+    "hi": "सड़कें और गड्ढे"
+   },
+   "keywords": "रस्ते आणि खड्डे pothole road footpath khadda",
+   "authority": {
+    "en": "Nagpur Municipal Corporation (NMC)",
+    "mr": "नागपूर महानगरपालिका (NMC)",
+    "hi": "नागपुर महानगरपालिका (NMC)"
+   },
+   "phones": [
+    "155304"
+   ],
+   "online": [
+    {
+     "url": "https://nmcnagpur.gov.in",
+     "label": {
+      "en": "NMC website",
+      "mr": "महापालिकेची वेबसाइट",
+      "hi": "नगर निगम की वेबसाइट"
+     }
+    },
+    {
+     "text": {
+      "en": "or",
+      "mr": "किंवा",
+      "hi": "या"
+     }
+    },
+    {
+     "url": "https://play.google.com/store/apps/details?id=com.app.newnmc",
+     "label": {
+      "en": "My Nagpur app (Android)",
+      "mr": "My Nagpur ॲप (Android)",
+      "hi": "My Nagpur ऐप (Android)"
+     }
+    }
+   ],
+   "tips": [
+    {
+     "en": "Give the nearest landmark and a photo.",
+     "mr": "जवळची ओळखीची खूण सांगा आणि फोटो द्या.",
+     "hi": "पास की कोई पहचान बताएँ और फ़ोटो दें।"
+    },
+    {
+     "en": "Some roads belong to other agencies. If NMC says it is not theirs, ask which agency and use Aaple Sarkar.",
+     "mr": "काही रस्ते इतर संस्थांच्या ताब्यात असतात. रस्ता आमचा नाही असे महापालिकेने सांगितल्यास, तो कोणाचा आहे ते विचारा आणि आपले सरकारवर तक्रार करा.",
+     "hi": "कुछ सड़कें दूसरी एजेंसियों की होती हैं। निगम कहे कि सड़क उसकी नहीं है, तो पूछें किसकी है और आपले सरकार पर शिकायत करें।"
+    }
+   ],
+   "source": "Helpline: The Hitavada, Feb 2025",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": []
+  },
+  {
+   "id": "garbage",
+   "title": {
+    "en": "Garbage and cleaning",
+    "mr": "कचरा आणि स्वच्छता",
+    "hi": "कचरा और सफ़ाई"
+   },
+   "keywords": "कचरा garbage waste trash kachra sweeping dirty",
+   "authority": {
+    "en": "NMC sanitation department",
+    "mr": "महापालिकेचा स्वच्छता विभाग",
+    "hi": "नगर निगम का स्वच्छता विभाग"
+   },
+   "phones": [
+    "155304"
+   ],
+   "online": [
+    {
+     "url": "https://nmcnagpur.gov.in",
+     "label": {
+      "en": "NMC website",
+      "mr": "महापालिकेची वेबसाइट",
+      "hi": "नगर निगम की वेबसाइट"
+     }
+    },
+    {
+     "text": {
+      "en": "or",
+      "mr": "किंवा",
+      "hi": "या"
+     }
+    },
+    {
+     "url": "https://play.google.com/store/apps/details?id=com.app.newnmc",
+     "label": {
+      "en": "My Nagpur app (Android)",
+      "mr": "My Nagpur ॲप (Android)",
+      "hi": "My Nagpur ऐप (Android)"
+     }
+    }
+   ],
+   "tips": [
+    {
+     "en": "Say whether it is missed collection, dumping or a dirty street.",
+     "mr": "कचरा उचलला नाही, कचरा टाकला आहे की रस्ता अस्वच्छ आहे, ते सांगा.",
+     "hi": "बताएँ कि कचरा उठाया नहीं गया, कहीं फेंका गया है या सड़क गंदी है।"
+    },
+    {
+     "en": "Mention how many days it has been there.",
+     "mr": "किती दिवसांपासून ही स्थिती आहे ते सांगा.",
+     "hi": "बताएँ कि यह कितने दिनों से है।"
+    }
+   ],
+   "source": "Helpline: The Hitavada, Feb 2025",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": []
+  },
+  {
+   "id": "lights",
+   "title": {
+    "en": "Streetlight not working",
+    "mr": "पथदिवा बंद आहे",
+    "hi": "स्ट्रीटलाइट बंद है"
+   },
+   "keywords": "पथदिवे streetlight light dark pole",
+   "authority": {
+    "en": "NMC electrical department",
+    "mr": "महापालिकेचा विद्युत विभाग",
+    "hi": "नगर निगम का विद्युत विभाग"
+   },
+   "phones": [
+    "155304"
+   ],
+   "online": [
+    {
+     "url": "https://nmcnagpur.gov.in",
+     "label": {
+      "en": "NMC website",
+      "mr": "महापालिकेची वेबसाइट",
+      "hi": "नगर निगम की वेबसाइट"
+     }
+    },
+    {
+     "text": {
+      "en": "or",
+      "mr": "किंवा",
+      "hi": "या"
+     }
+    },
+    {
+     "url": "https://play.google.com/store/apps/details?id=com.app.newnmc",
+     "label": {
+      "en": "My Nagpur app (Android)",
+      "mr": "My Nagpur ॲप (Android)",
+      "hi": "My Nagpur ऐप (Android)"
+     }
+    }
+   ],
+   "tips": [
+    {
+     "en": "Note the pole number if there is one.",
+     "mr": "खांबावर क्रमांक असल्यास तो नोंदवा.",
+     "hi": "खंभे पर नंबर हो तो लिख लें।"
+    },
+    {
+     "en": "For exposed or fallen wires, keep away and call 1912 or 112.",
+     "mr": "उघड्या किंवा पडलेल्या तारांपासून दूर राहा आणि 1912 किंवा 112 वर फोन करा.",
+     "hi": "खुले या गिरे हुए तारों से दूर रहें और 1912 या 112 पर फ़ोन करें।"
+    }
+   ],
+   "source": "Helpline: The Hitavada, Feb 2025",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": []
+  },
+  {
+   "id": "drains",
+   "title": {
+    "en": "Drains and sewage",
+    "mr": "गटार आणि सांडपाणी",
+    "hi": "नाली और सीवर"
+   },
+   "keywords": "गटार आणि सांडपाणी drain sewer sewage gutter flooding manhole waterlogging",
+   "authority": {
+    "en": "NMC. For flood danger, the district disaster control room",
+    "mr": "महापालिका. पुराचा धोका असल्यास जिल्हा आपत्ती नियंत्रण कक्ष",
+    "hi": "नगर निगम। बाढ़ का ख़तरा हो तो ज़िला आपदा नियंत्रण कक्ष"
+   },
+   "phones": [
+    "155304",
+    "0712-2562668"
+   ],
+   "online": [
+    {
+     "url": "https://nmcnagpur.gov.in",
+     "label": {
+      "en": "NMC website",
+      "mr": "महापालिकेची वेबसाइट",
+      "hi": "नगर निगम की वेबसाइट"
+     }
+    },
+    {
+     "text": {
+      "en": "or",
+      "mr": "किंवा",
+      "hi": "या"
+     }
+    },
+    {
+     "url": "https://play.google.com/store/apps/details?id=com.app.newnmc",
+     "label": {
+      "en": "My Nagpur app (Android)",
+      "mr": "My Nagpur ॲप (Android)",
+      "hi": "My Nagpur ऐप (Android)"
+     }
+    }
+   ],
+   "tips": [
+    {
+     "en": "Report an open manhole as urgent.",
+     "mr": "उघडे मॅनहोल असल्यास तातडीची तक्रार म्हणून कळवा.",
+     "hi": "खुला मैनहोल हो तो तुरंत और अति-आवश्यक बताकर शिकायत करें।"
+    },
+    {
+     "en": "If homes are flooding, call the district control room.",
+     "mr": "घरांमध्ये पाणी शिरत असल्यास जिल्हा नियंत्रण कक्षाला फोन करा.",
+     "hi": "घरों में पानी भर रहा हो तो ज़िला नियंत्रण कक्ष को फ़ोन करें।"
+    }
+   ],
+   "source": "Helpline: The Hitavada, Feb 2025. Control room: nagpur.gov.in",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": []
+  },
+  {
+   "id": "water",
+   "title": {
+    "en": "Water supply or water bill",
+    "mr": "पाणीपुरवठा किंवा पाणीपट्टी",
+    "hi": "पानी की आपूर्ति या पानी का बिल"
+   },
+   "keywords": "पाणी water tap paani pani leak dirty contaminated bill tanker",
+   "authority": {
+    "en": "Orange City Water (OCW), which runs the supply for NMC",
+    "mr": "ऑरेंज सिटी वॉटर (OCW); महापालिकेसाठी पाणीपुरवठा चालवते",
+    "hi": "ऑरेंज सिटी वॉटर (OCW); नगर निगम के लिए जलापूर्ति चलाती है"
+   },
+   "phones": [
+    "1800-266-9899"
+   ],
+   "online": [
+    {
+     "url": "https://www.ocwindia.com",
+     "label": {
+      "en": "OCW website",
+      "mr": "OCW वेबसाइट",
+      "hi": "OCW वेबसाइट"
+     }
+    },
+    {
+     "text": {
+      "en": "or contact@ocwindia.com",
+      "mr": "किंवा contact@ocwindia.com",
+      "hi": "या contact@ocwindia.com"
+     }
+    }
+   ],
+   "tips": [
+    {
+     "en": "The helpline is open 24 hours and gives you a complaint number.",
+     "mr": "हेल्पलाइन २४ तास सुरू असते आणि तक्रार क्रमांक देते.",
+     "hi": "हेल्पलाइन 24 घंटे चालू रहती है और शिकायत संख्या देती है।"
+    },
+    {
+     "en": "OCW repairs leaks before the meter.",
+     "mr": "मीटरच्या आधीची गळती OCW दुरुस्त करते.",
+     "hi": "मीटर से पहले का रिसाव OCW ठीक करती है।"
+    },
+    {
+     "en": "Do not drink water that smells or looks dirty while you wait.",
+     "mr": "दुरुस्ती होईपर्यंत वास येणारे किंवा गढूळ पाणी पिऊ नका.",
+     "hi": "ठीक होने तक बदबूदार या गंदा पानी न पिएँ।"
+    }
+   ],
+   "source": "ocwindia.com",
+   "basis": "official",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://ocwindia.com/consumer_corner/faq"
+   ]
+  },
+  {
+   "id": "power",
+   "title": {
+    "en": "Power cut or electricity bill",
+    "mr": "वीज खंडित किंवा वीजबिल",
+    "hi": "बिजली कटौती या बिजली बिल"
+   },
+   "keywords": "वीज electricity power cut light bill meter vij mahavitaran msedcl",
+   "authority": {
+    "en": "Mahavitaran (MSEDCL)",
+    "mr": "महावितरण (MSEDCL)",
+    "hi": "महावितरण (MSEDCL)"
+   },
+   "phones": [
+    "1912",
+    "1800-233-3435",
+    "1800-212-3435"
+   ],
+   "online": [
+    {
+     "url": "https://www.mahadiscom.in",
+     "label": {
+      "en": "Mahavitaran website",
+      "mr": "महावितरण वेबसाइट",
+      "hi": "महावितरण वेबसाइट"
+     }
+    },
+    {
+     "text": {
+      "en": "or its app",
+      "mr": "किंवा त्यांचे ॲप",
+      "hi": "या उनका ऐप"
+     }
+    }
+   ],
+   "tips": [
+    {
+     "en": "Keep your 12-digit consumer number ready.",
+     "mr": "तुमचा १२ अंकी ग्राहक क्रमांक तयार ठेवा.",
+     "hi": "अपना 12 अंकों का उपभोक्ता नंबर तैयार रखें।"
+    },
+    {
+     "en": "To report a cut by SMS, send NOPOWER and your consumer number to 9930399303.",
+     "mr": "SMS ने कळवण्यासाठी NOPOWER आणि तुमचा ग्राहक क्रमांक 9930399303 वर पाठवा.",
+     "hi": "SMS से बताने के लिए NOPOWER और अपना उपभोक्ता नंबर 9930399303 पर भेजें।"
+    },
+    {
+     "en": "If the complaint is not settled, ask about the consumer grievance forum, then the Electricity Ombudsman in Nagpur.",
+     "mr": "तक्रार सुटली नाही, तर ग्राहक गाऱ्हाणे निवारण मंच आणि त्यानंतर नागपूरचे विद्युत लोकपाल यांच्याविषयी विचारा.",
+     "hi": "शिकायत हल न हो तो उपभोक्ता शिकायत निवारण मंच और फिर नागपुर के विद्युत लोकपाल के बारे में पूछें।"
+    }
+   ],
+   "source": "mahadiscom.in; SMS: Lokmat Times",
+   "basis": "official",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://www.mahadiscom.in/en/contact-us/"
+   ]
+  },
+  {
+   "id": "crime",
+   "title": {
+    "en": "Crime or safety",
+    "mr": "गुन्हा किंवा सुरक्षितता",
+    "hi": "अपराध या सुरक्षा"
+   },
+   "keywords": "पोलीस police crime theft harassment safety fir",
+   "authority": {
+    "en": "Nagpur Police",
+    "mr": "नागपूर पोलीस",
+    "hi": "नागपुर पुलिस"
+   },
+   "phones": [
+    "112",
+    "0712-2560200"
+   ],
+   "online": [
+    {
+     "url": "https://nagpurpolice.gov.in",
+     "label": {
+      "en": "Nagpur Police website",
+      "mr": "नागपूर पोलीस वेबसाइट",
+      "hi": "नागपुर पुलिस वेबसाइट"
+     }
+    }
+   ],
+   "tips": [
+    {
+     "en": "Call 112 if anyone is in danger.",
+     "mr": "कोणी धोक्यात असल्यास 112 वर फोन करा.",
+     "hi": "कोई ख़तरे में हो तो 112 पर फ़ोन करें।"
+    },
+    {
+     "en": "For other matters, go to your nearest police station.",
+     "mr": "इतर बाबींसाठी जवळच्या पोलीस ठाण्यात जा.",
+     "hi": "बाकी मामलों के लिए नज़दीकी पुलिस थाने जाएँ।"
+    }
+   ],
+   "source": "nagpurpolice.gov.in",
+   "basis": "official",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://nagpurpolice.gov.in/header.html"
+   ]
+  },
+  {
+   "id": "fraud",
+   "title": {
+    "en": "Online fraud",
+    "mr": "ऑनलाइन फसवणूक",
+    "hi": "ऑनलाइन धोखाधड़ी"
+   },
+   "keywords": "सायबर फसवणूक cyber fraud scam upi bank otp online",
+   "authority": {
+    "en": "National cybercrime helpline",
+    "mr": "राष्ट्रीय सायबर गुन्हे हेल्पलाइन",
+    "hi": "राष्ट्रीय साइबर अपराध हेल्पलाइन"
+   },
+   "phones": [
+    "1930"
+   ],
+   "online": [
+    {
+     "url": "https://cybercrime.gov.in",
+     "label": {
+      "en": "National cybercrime portal",
+      "mr": "राष्ट्रीय सायबर गुन्हे पोर्टल",
+      "hi": "राष्ट्रीय साइबर अपराध पोर्टल"
+     }
+    }
+   ],
+   "tips": [
+    {
+     "en": "Call at once. Quick reporting gives the best chance of stopping the money.",
+     "mr": "लगेच फोन करा. लवकर कळवल्यास पैसे थांबवण्याची शक्यता जास्त असते.",
+     "hi": "तुरंत फ़ोन करें। जल्दी बताने पर पैसे रुकने की संभावना ज़्यादा होती है।"
+    },
+    {
+     "en": "Tell your bank too, and keep the transaction ID.",
+     "mr": "बँकेलाही कळवा आणि व्यवहार क्रमांक जपून ठेवा.",
+     "hi": "बैंक को भी बताएँ और लेन-देन संख्या सँभालकर रखें।"
+    }
+   ],
+   "source": "nagpurgraminpolice.gov.in",
+   "basis": "official",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://nagpurgraminpolice.gov.in"
+   ]
+  },
+  {
+   "id": "office",
+   "title": {
+    "en": "A government office is not helping",
+    "mr": "सरकारी कार्यालय मदत करत नाही",
+    "hi": "सरकारी कार्यालय मदद नहीं कर रहा"
+   },
+   "keywords": "शासकीय कार्यालय ration pension certificate delay bribe office tehsil collector grievance",
+   "authority": {
+    "en": "Maharashtra state grievance system",
+    "mr": "महाराष्ट्र राज्य तक्रार निवारण प्रणाली",
+    "hi": "महाराष्ट्र राज्य शिकायत निवारण प्रणाली"
+   },
+   "phones": [],
+   "online": [
+    {
+     "url": "https://aaplesarkar.maharashtra.gov.in",
+     "label": {
+      "en": "Aaple Sarkar",
+      "mr": "आपले सरकार",
+      "hi": "आपले सरकार"
+     }
+    }
+   ],
+   "tips": [
+    {
+     "en": "Choose Nagpur district and the department concerned.",
+     "mr": "नागपूर जिल्हा आणि संबंधित विभाग निवडा.",
+     "hi": "नागपुर ज़िला और संबंधित विभाग चुनें।"
+    },
+    {
+     "en": "Attach your application receipt.",
+     "mr": "अर्जाची पावती जोडा.",
+     "hi": "आवेदन की रसीद लगाएँ।"
+    },
+    {
+     "en": "Use this for ration, pension, land record and certificate delays.",
+     "mr": "रेशन, पेन्शन, जमिनीच्या नोंदी आणि दाखल्यांतील विलंबासाठी याचा वापर करा.",
+     "hi": "राशन, पेंशन, भूमि रिकॉर्ड और प्रमाणपत्र में देरी के लिए इसका उपयोग करें।"
+    }
+   ],
+   "source": "latur.gov.in, negd.gov.in",
+   "basis": "official",
+   "checked_on": "2026-12-31",
+   "watch": []
+  },
+  {
+   "id": "rural",
+   "title": {
+    "en": "I live outside the city",
+    "mr": "मी शहराबाहेर राहतो/राहते",
+    "hi": "मैं शहर के बाहर रहता/रहती हूँ"
+   },
+   "keywords": "ग्रामीण भाग village rural gram panchayat zilla parishad katol ramtek kamptee umred hingna saoner",
+   "authority": {
+    "en": "Your gram panchayat, municipal council or Zilla Parishad",
+    "mr": "तुमची ग्रामपंचायत, नगरपरिषद किंवा जिल्हा परिषद",
+    "hi": "आपकी ग्राम पंचायत, नगर परिषद या ज़िला परिषद"
+   },
+   "phones": [
+    "0712-2562668"
+   ],
+   "online": [
+    {
+     "url": "https://nagpur.gov.in",
+     "label": {
+      "en": "Nagpur district website",
+      "mr": "नागपूर जिल्हा वेबसाइट",
+      "hi": "नागपुर ज़िला वेबसाइट"
+     }
+    },
+    {
+     "text": {
+      "en": ", which links to the Zilla Parishad",
+      "mr": "(येथे जिल्हा परिषदेची लिंक आहे)",
+      "hi": "(यहाँ ज़िला परिषद का लिंक है)"
+     }
+    }
+   ],
+   "tips": [
+    {
+     "en": "Start with the gram panchayat in a village, or the municipal council in a town.",
+     "mr": "गावात आधी ग्रामपंचायतीकडे, तर लहान शहरात नगरपरिषदेकडे जा.",
+     "hi": "गाँव में पहले ग्राम पंचायत और कस्बे में नगर परिषद के पास जाएँ।"
+    },
+    {
+     "en": "Electricity complaints still go to Mahavitaran.",
+     "mr": "विजेच्या तक्रारी महावितरणकडेच करा.",
+     "hi": "बिजली की शिकायतें महावितरण से ही करें।"
+    },
+    {
+     "en": "The number above is the district disaster control room, for emergencies such as floods.",
+     "mr": "वरील क्रमांक जिल्हा आपत्ती नियंत्रण कक्षाचा आहे; तो पुरासारख्या आपत्तींसाठी आहे.",
+     "hi": "ऊपर का नंबर ज़िला आपदा नियंत्रण कक्ष का है; यह बाढ़ जैसी आपात स्थितियों के लिए है।"
+    }
+   ],
+   "source": "nagpur.gov.in",
+   "basis": "official",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://nagpur.gov.in/"
+   ]
+  }
+ ]
+}

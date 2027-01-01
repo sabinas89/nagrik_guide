@@ -1,0 +1,50 @@
+# Checks the data on every push and pull request.
+# Publishes site/ to GitHub Pages only when the checks pass on main.
+name: Check and publish
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:     # lets you re-run it from the Actions tab
+
+permissions: {}          # no access unless a job asks for it
+
+# Never run two publishes at once; let a running one finish.
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate data (no internet needed)
+        run: python3 tools/check.py --validate
+      - name: Run tests
+        run: python3 -m unittest discover -s tools -p "test_*.py" -v
+
+  publish:
+    needs: check
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site       # only the site folder is published, never tools/ or checks/
+      - id: deploy
+        uses: actions/deploy-pages@v4

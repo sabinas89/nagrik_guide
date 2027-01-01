@@ -1,0 +1,1534 @@
+{
+ "schema_version": "2.0",
+ "schemes": [
+  {
+   "id": "vay",
+   "title": {
+    "en": "Ayushman Vay Vandana card",
+    "mr": "आयुष्मान वय वंदना कार्ड",
+    "hi": "आयुष्मान वय वंदना कार्ड"
+   },
+   "group": {
+    "en": "Seniors",
+    "mr": "ज्येष्ठ नागरिक",
+    "hi": "वरिष्ठ नागरिक"
+   },
+   "state": "ALL",
+   "status": {
+    "value": "open"
+   },
+   "benefit": {
+    "en": "Up to ₹5 lakh of hospital treatment a year",
+    "mr": "वर्षाला ₹5 लाखांपर्यंत रुग्णालयातील उपचार",
+    "hi": "साल में ₹5 लाख तक अस्पताल में इलाज"
+   },
+   "who": {
+    "en": "70 or older, whatever your income. The cover is shared within a family.",
+    "mr": "वय ७० किंवा अधिक; उत्पन्नाची अट नाही. हे संरक्षण कुटुंबात सामायिक असते.",
+    "hi": "उम्र 70 या अधिक; आय की कोई शर्त नहीं। यह कवर परिवार में साझा होता है।"
+   },
+   "eligibility": {
+    "min_age": 70
+   },
+   "finder": {
+    "ask": [
+     "age"
+    ],
+    "ticks": []
+   },
+   "documents": [
+    {
+     "en": "Aadhaar, with the correct date of birth",
+     "mr": "योग्य जन्मतारीख असलेले आधार",
+     "hi": "सही जन्मतिथि वाला आधार"
+    }
+   ],
+   "apply": [
+    {
+     "url": "https://beneficiary.nha.gov.in",
+     "label": {
+      "en": "Ayushman beneficiary portal",
+      "mr": "आयुष्मान लाभार्थी पोर्टल",
+      "hi": "आयुष्मान लाभार्थी पोर्टल"
+     }
+    },
+    {
+     "text": {
+      "en": "or the Ayushman app",
+      "mr": "किंवा आयुष्मान ॲप",
+      "hi": "या आयुष्मान ऐप"
+     }
+    }
+   ],
+   "phone": "14555",
+   "keywords": "health hospital senior old",
+   "source": "Rajya Sabha reply, Feb 2025",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://www.myscheme.gov.in/schemes/ab-pmjay"
+   ],
+   "facts": [
+    500000,
+    70
+   ]
+  },
+  {
+   "id": "mjp",
+   "title": {
+    "en": "Mahatma Jyotirao Phule Jan Arogya Yojana",
+    "mr": "महात्मा जोतिराव फुले जन आरोग्य योजना",
+    "hi": "महात्मा ज्योतिराव फुले जन आरोग्य योजना"
+   },
+   "group": {
+    "en": "Health",
+    "mr": "आरोग्य",
+    "hi": "स्वास्थ्य"
+   },
+   "state": "MH",
+   "status": {
+    "value": "open"
+   },
+   "benefit": {
+    "en": "Cashless treatment up to ₹5 lakh per family a year",
+    "mr": "प्रति कुटुंब वर्षाला ₹5 लाखांपर्यंत कॅशलेस उपचार",
+    "hi": "प्रति परिवार साल में ₹5 लाख तक कैशलेस इलाज"
+   },
+   "who": {
+    "en": "Mainly families with a yellow, orange, Antyodaya or Annapurna ration card. Other families should ask the Arogyamitra desk at a listed hospital.",
+    "mr": "मुख्यतः पिवळे, केशरी, अंत्योदय किंवा अन्नपूर्णा रेशन कार्ड असलेली कुटुंबे. इतरांनी यादीतील रुग्णालयातील आरोग्यमित्र कक्षात विचारावे.",
+    "hi": "मुख्य रूप से पीले, केसरिया, अंत्योदय या अन्नपूर्णा राशन कार्ड वाले परिवार। बाकी लोग सूची वाले अस्पताल में आरोग्यमित्र डेस्क पर पूछें।"
+   },
+   "eligibility": {},
+   "finder": {
+    "ask": [],
+    "ticks": []
+   },
+   "documents": [
+    {
+     "en": "Ration card",
+     "mr": "रेशन कार्ड",
+     "hi": "राशन कार्ड"
+    },
+    {
+     "en": "Aadhaar or other photo ID",
+     "mr": "आधार किंवा इतर फोटो ओळखपत्र",
+     "hi": "आधार या कोई अन्य फ़ोटो पहचान पत्र"
+    }
+   ],
+   "apply": [
+    {
+     "url": "https://www.jeevandayee.gov.in",
+     "label": {
+      "en": "Scheme website and hospital list",
+      "mr": "योजनेची वेबसाइट आणि रुग्णालयांची यादी",
+      "hi": "योजना की वेबसाइट और अस्पतालों की सूची"
+     }
+    }
+   ],
+   "phone": "155388",
+   "keywords": "hospital surgery mjpjay medical",
+   "source": "myscheme.gov.in; cover and helpline from insurers’ guides",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://www.myscheme.gov.in/schemes/mjpjay"
+   ],
+   "facts": [
+    500000
+   ]
+  },
+  {
+   "id": "lb",
+   "title": {
+    "en": "Majhi Ladki Bahin Yojana",
+    "mr": "माझी लाडकी बहीण योजना",
+    "hi": "माझी लाडकी बहिन योजना"
+   },
+   "group": {
+    "en": "Women",
+    "mr": "महिला",
+    "hi": "महिलाएँ"
+   },
+   "state": "MH",
+   "status": {
+    "value": "closed_to_new",
+    "tag": {
+     "en": "New applications closed",
+     "mr": "नवीन अर्ज बंद",
+     "hi": "नए आवेदन बंद"
+    },
+    "note": {
+     "en": "Still running for existing members, but payments have been arriving late. New applications are closed. Beware of fake “registration reopened” links.",
+     "mr": "सध्याच्या लाभार्थींसाठी योजना सुरू आहे, पण हप्ते उशिरा मिळत आहेत. नवीन अर्ज बंद आहेत. “नोंदणी पुन्हा सुरू” अशा बनावट लिंकपासून सावध राहा.",
+     "hi": "मौजूदा लाभार्थियों के लिए योजना जारी है, लेकिन किस्तें देर से मिल रही हैं। नए आवेदन बंद हैं। “पंजीकरण फिर शुरू” वाले फ़र्ज़ी लिंक से सावधान रहें।"
+    }
+   },
+   "benefit": {
+    "en": "₹1,500 a month",
+    "mr": "दरमहा ₹1,500",
+    "hi": "हर महीने ₹1,500"
+   },
+   "who": {
+    "en": "Women aged 21 to 65 in Maharashtra with family income up to ₹2.5 lakh. Families with an income-tax payer or a four-wheeler are excluded.",
+    "mr": "महाराष्ट्रातील २१ ते ६५ वयाच्या महिला, कौटुंबिक उत्पन्न ₹2.5 लाखांपर्यंत. कुटुंबात आयकरदाता किंवा चारचाकी असल्यास अपात्र.",
+    "hi": "महाराष्ट्र की 21 से 65 साल की महिलाएँ, परिवार की आय ₹2.5 लाख तक। परिवार में आयकरदाता या चारपहिया वाहन हो तो अपात्र।"
+   },
+   "eligibility": {
+    "min_age": 21,
+    "max_age": 65,
+    "max_annual_income_inr": 250000,
+    "gender": "f"
+   },
+   "finder": {
+    "ask": [
+     "gender"
+    ],
+    "ticks": []
+   },
+   "documents": [
+    {
+     "en": "Existing members: Aadhaar-linked bank account and e-KYC",
+     "mr": "सध्याच्या लाभार्थी: आधारशी जोडलेले बँक खाते आणि ई-केवायसी",
+     "hi": "मौजूदा लाभार्थी: आधार से जुड़ा बैंक खाता और ई-केवाईसी"
+    }
+   ],
+   "apply": [
+    {
+     "url": "https://ladakibahin.maharashtra.gov.in",
+     "label": {
+      "en": "Scheme portal",
+      "mr": "योजनेचे पोर्टल",
+      "hi": "योजना पोर्टल"
+     }
+    },
+    {
+     "text": {
+      "en": ". It showed an error when we tried it on 31 December 2026. If it does not open for you, call 181.",
+      "mr": ". ३१ डिसेंबर २०२६ रोजी आम्ही पाहिले तेव्हा येथे त्रुटी दिसली. पोर्टल उघडत नसल्यास 181 वर फोन करा.",
+      "hi": ". 31 दिसंबर 2026 को हमने देखा तो यहाँ त्रुटि आई। पोर्टल न खुले तो 181 पर फ़ोन करें।"
+     }
+    }
+   ],
+   "phone": "181",
+   "keywords": "ladki bahin woman",
+   "source": "News and guide sites, Dec 2026",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://www.myscheme.gov.in/schemes/mmlby"
+   ],
+   "facts": [
+    1500,
+    21,
+    65,
+    250000
+   ]
+  },
+  {
+   "id": "lek",
+   "title": {
+    "en": "Lek Ladki Yojana",
+    "mr": "लेक लाडकी योजना",
+    "hi": "लेक लाडकी योजना"
+   },
+   "group": {
+    "en": "Girls",
+    "mr": "मुली",
+    "hi": "बेटियाँ"
+   },
+   "state": "MH",
+   "status": {
+    "value": "open"
+   },
+   "benefit": {
+    "en": "₹1,01,000 in five payments, from birth to age 18",
+    "mr": "जन्मापासून १८ वर्षांपर्यंत पाच हप्त्यांत ₹1,01,000",
+    "hi": "जन्म से 18 साल तक पाँच किस्तों में ₹1,01,000"
+   },
+   "who": {
+    "en": "Girls born on or after 1 April 2023, in families with a yellow or orange ration card and income up to ₹1 lakh.",
+    "mr": "१ एप्रिल २०२३ रोजी किंवा नंतर जन्मलेल्या मुली; कुटुंबाकडे पिवळे किंवा केशरी रेशन कार्ड आणि उत्पन्न ₹1 लाखांपर्यंत.",
+    "hi": "1 अप्रैल 2023 या उसके बाद जन्मी बेटियाँ; परिवार के पास पीला या केसरिया राशन कार्ड और आय ₹1 लाख तक।"
+   },
+   "eligibility": {
+    "max_annual_income_inr": 100000,
+    "ration_card_not": [
+     "w",
+     "n"
+    ]
+   },
+   "finder": {
+    "ask": [],
+    "ticks": [
+     "girl"
+    ]
+   },
+   "documents": [
+    {
+     "en": "Birth certificate",
+     "mr": "जन्म दाखला",
+     "hi": "जन्म प्रमाणपत्र"
+    },
+    {
+     "en": "Ration card",
+     "mr": "रेशन कार्ड",
+     "hi": "राशन कार्ड"
+    },
+    {
+     "en": "Parents’ Aadhaar",
+     "mr": "आई-वडिलांचे आधार",
+     "hi": "माता-पिता का आधार"
+    },
+    {
+     "en": "Bank details",
+     "mr": "बँक खात्याचा तपशील",
+     "hi": "बैंक खाते का विवरण"
+    }
+   ],
+   "apply": [
+    {
+     "text": {
+      "en": "Your anganwadi, or online through",
+      "mr": "तुमची अंगणवाडी किंवा ऑनलाइन:",
+      "hi": "आपकी आंगनवाड़ी या ऑनलाइन:"
+     }
+    },
+    {
+     "url": "https://mahadbt.maharashtra.gov.in",
+     "label": {
+      "en": "MahaDBT",
+      "mr": "महाडीबीटी",
+      "hi": "महाडीबीटी"
+     }
+    }
+   ],
+   "phone": null,
+   "keywords": "daughter girl child baby",
+   "source": "zpsatara.gov.in; eGov magazine, Nov 2026",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://www.zpsatara.gov.in/?p=8588"
+   ],
+   "facts": [
+    101000
+   ]
+  },
+  {
+   "id": "sg",
+   "title": {
+    "en": "Sanjay Gandhi Niradhar Anudan",
+    "mr": "संजय गांधी निराधार अनुदान",
+    "hi": "संजय गांधी निराधार अनुदान"
+   },
+   "group": {
+    "en": "Support",
+    "mr": "आधार",
+    "hi": "सहायता"
+   },
+   "state": "MH",
+   "status": {
+    "value": "open"
+   },
+   "benefit": {
+    "en": "₹1,500 a month, or ₹2,500 for people with disabilities",
+    "mr": "दरमहा ₹1,500; दिव्यांगांना ₹2,500",
+    "hi": "हर महीने ₹1,500; दिव्यांगों को ₹2,500"
+   },
+   "who": {
+    "en": "People under 65 without support, including widows, people with disabilities and those with serious illness. Income up to ₹21,000 a year or on the BPL list, and 15 years in Maharashtra.",
+    "mr": "६५ वर्षांखालील निराधार व्यक्ती; यात विधवा, दिव्यांग आणि गंभीर आजारी व्यक्तींचा समावेश आहे. वार्षिक उत्पन्न ₹21,000 पर्यंत किंवा BPL यादीत नाव, आणि महाराष्ट्रात १५ वर्षे वास्तव्य.",
+    "hi": "65 साल से कम उम्र के बेसहारा लोग; इनमें विधवा, दिव्यांग और गंभीर रूप से बीमार लोग शामिल हैं। सालाना आय ₹21,000 तक या BPL सूची में नाम, और महाराष्ट्र में 15 साल से निवास।"
+   },
+   "eligibility": {
+    "max_age": 64,
+    "max_annual_income_inr": 21000
+   },
+   "finder": {
+    "ask": [],
+    "ticks": [
+     "support",
+     "disability"
+    ]
+   },
+   "documents": [
+    {
+     "en": "Income certificate",
+     "mr": "उत्पन्नाचा दाखला",
+     "hi": "आय प्रमाणपत्र"
+    },
+    {
+     "en": "Proof of residence and age",
+     "mr": "रहिवास आणि वयाचा पुरावा",
+     "hi": "निवास और उम्र का प्रमाण"
+    },
+    {
+     "en": "Proof of your situation, such as a disability or death certificate",
+     "mr": "परिस्थितीचा पुरावा, जसे दिव्यांगत्व प्रमाणपत्र किंवा मृत्यू दाखला",
+     "hi": "स्थिति का प्रमाण, जैसे दिव्यांगता या मृत्यु प्रमाणपत्र"
+    }
+   ],
+   "apply": [
+    {
+     "text": {
+      "en": "Tehsil office, talathi or",
+      "mr": "तहसील कार्यालय, तलाठी किंवा",
+      "hi": "तहसील कार्यालय, तलाठी या"
+     }
+    },
+    {
+     "url": "https://aaplesarkar.mahaonline.gov.in",
+     "label": {
+      "en": "Aaple Sarkar services",
+      "mr": "आपले सरकार सेवा",
+      "hi": "आपले सरकार सेवा"
+     }
+    }
+   ],
+   "phone": null,
+   "keywords": "widow disability pension destitute",
+   "source": "thane.nic.in, amravati.gov.in, vikaspedia.in",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://amravati.gov.in/scheme/sanjay-gandhi-niradhar-yojana/"
+   ],
+   "facts": [
+    1500
+   ]
+  },
+  {
+   "id": "sb",
+   "title": {
+    "en": "Shravanbal state pension",
+    "mr": "श्रावणबाळ राज्य निवृत्तीवेतन",
+    "hi": "श्रावणबाल राज्य पेंशन"
+   },
+   "group": {
+    "en": "Seniors",
+    "mr": "ज्येष्ठ नागरिक",
+    "hi": "वरिष्ठ नागरिक"
+   },
+   "state": "MH",
+   "status": {
+    "value": "open"
+   },
+   "benefit": {
+    "en": "₹1,500 a month, or ₹2,500 for people with disabilities",
+    "mr": "दरमहा ₹1,500; दिव्यांगांना ₹2,500",
+    "hi": "हर महीने ₹1,500; दिव्यांगों को ₹2,500"
+   },
+   "who": {
+    "en": "People aged 65 and over with very low income, or on the BPL list.",
+    "mr": "६५ वर्षे आणि त्यावरील, अत्यंत कमी उत्पन्न असलेल्या किंवा BPL यादीतील व्यक्ती.",
+    "hi": "65 साल और उससे ऊपर के बहुत कम आय वाले या BPL सूची के लोग।"
+   },
+   "eligibility": {
+    "min_age": 65
+   },
+   "finder": {
+    "ask": [
+     "age"
+    ],
+    "ticks": []
+   },
+   "documents": [
+    {
+     "en": "Age proof",
+     "mr": "वयाचा पुरावा",
+     "hi": "उम्र का प्रमाण"
+    },
+    {
+     "en": "Income certificate",
+     "mr": "उत्पन्नाचा दाखला",
+     "hi": "आय प्रमाणपत्र"
+    },
+    {
+     "en": "Proof of residence",
+     "mr": "रहिवासाचा पुरावा",
+     "hi": "निवास का प्रमाण"
+    }
+   ],
+   "apply": [
+    {
+     "text": {
+      "en": "Tehsil office or talathi. See the",
+      "mr": "तहसील कार्यालय किंवा तलाठी. तसेच पहा:",
+      "hi": "तहसील कार्यालय या तलाठी। यह भी देखें:"
+     }
+    },
+    {
+     "url": "https://sjsa.maharashtra.gov.in",
+     "label": {
+      "en": "Social Justice department",
+      "mr": "सामाजिक न्याय विभाग",
+      "hi": "सामाजिक न्याय विभाग"
+     }
+    }
+   ],
+   "phone": null,
+   "keywords": "old age pension senior",
+   "source": "thane.nic.in; Free Press Journal, 2025",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://thane.nic.in/en/sanjay-ghandhi-niradhar-yojana/"
+   ],
+   "facts": [
+    1500
+   ]
+  },
+  {
+   "id": "pm",
+   "title": {
+    "en": "PM Awas Yojana Urban 2.0",
+    "mr": "पीएम आवास योजना शहरी 2.0",
+    "hi": "पीएम आवास योजना शहरी 2.0"
+   },
+   "group": {
+    "en": "Housing",
+    "mr": "घर",
+    "hi": "आवास"
+   },
+   "state": "ALL",
+   "status": {
+    "value": "open"
+   },
+   "benefit": {
+    "en": "Up to ₹2.5 lakh to build or buy a home",
+    "mr": "घर बांधण्यासाठी किंवा घेण्यासाठी ₹2.5 लाखांपर्यंत",
+    "hi": "घर बनाने या ख़रीदने के लिए ₹2.5 लाख तक"
+   },
+   "who": {
+    "en": "City families with no pucca house anywhere in India and income up to ₹9 lakh. The amount depends on income and type of help; home-loan subsidy is up to ₹1.8 lakh.",
+    "mr": "भारतात कुठेही पक्के घर नसलेली आणि ₹9 लाखांपर्यंत उत्पन्न असलेली शहरी कुटुंबे. रक्कम उत्पन्न आणि मदतीच्या प्रकारावर ठरते; गृहकर्ज अनुदान ₹1.8 लाखांपर्यंत आहे.",
+    "hi": "शहरी परिवार जिनका भारत में कहीं पक्का घर नहीं है और आय ₹9 लाख तक है। राशि आय और मदद के प्रकार पर निर्भर है; होम लोन सब्सिडी ₹1.8 लाख तक है।"
+   },
+   "eligibility": {
+    "max_annual_income_inr": 900000
+   },
+   "finder": {
+    "ask": [],
+    "ticks": [
+     "nohouse"
+    ]
+   },
+   "documents": [
+    {
+     "en": "Aadhaar for family members",
+     "mr": "कुटुंबातील सदस्यांचे आधार",
+     "hi": "परिवार के सदस्यों का आधार"
+    },
+    {
+     "en": "Income proof",
+     "mr": "उत्पन्नाचा पुरावा",
+     "hi": "आय का प्रमाण"
+    },
+    {
+     "en": "Land papers, if building",
+     "mr": "घर बांधत असल्यास जमिनीची कागदपत्रे",
+     "hi": "घर बना रहे हों तो ज़मीन के काग़ज़"
+    }
+   ],
+   "apply": [
+    {
+     "url": "https://pmaymis.gov.in",
+     "label": {
+      "en": "PMAY-U portal",
+      "mr": "PMAY-U पोर्टल",
+      "hi": "PMAY-U पोर्टल"
+     }
+    }
+   ],
+   "phone": null,
+   "keywords": "house home loan ghar",
+   "source": "pmaymis.gov.in, PIB",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://pmaymis.gov.in/pmaymis2_2024/PmayDefault.aspx"
+   ],
+   "facts": []
+  },
+  {
+   "id": "nk",
+   "title": {
+    "en": "Namo Shetkari Mahasanman Nidhi",
+    "mr": "नमो शेतकरी महासन्मान निधी",
+    "hi": "नमो शेतकरी महासन्मान निधि"
+   },
+   "group": {
+    "en": "Farmers",
+    "mr": "शेतकरी",
+    "hi": "किसान"
+   },
+   "state": "MH",
+   "status": {
+    "value": "open",
+    "tag": {
+     "en": "Rule change",
+     "mr": "नियमात बदल",
+     "hi": "नियम में बदलाव"
+    },
+    "note": {
+     "en": "Farmers who took the 2026 state loan waiver are excluded for one year.",
+     "mr": "२०२६ ची राज्य कर्जमाफी घेतलेले शेतकरी एका वर्षासाठी अपात्र आहेत.",
+     "hi": "2026 की राज्य कर्ज़माफ़ी लेने वाले किसान एक साल के लिए अपात्र हैं।"
+    }
+   },
+   "benefit": {
+    "en": "₹6,000 a year, on top of PM-KISAN",
+    "mr": "पीएम-किसानव्यतिरिक्त वर्षाला ₹6,000",
+    "hi": "पीएम-किसान के अलावा साल में ₹6,000"
+   },
+   "who": {
+    "en": "Farmers in Maharashtra who receive PM-KISAN.",
+    "mr": "पीएम-किसानचा लाभ घेणारे महाराष्ट्रातील शेतकरी.",
+    "hi": "पीएम-किसान पाने वाले महाराष्ट्र के किसान।"
+   },
+   "eligibility": {},
+   "finder": {
+    "ask": [],
+    "ticks": [
+     "farmer"
+    ]
+   },
+   "documents": [
+    {
+     "en": "Active PM-KISAN record with e-KYC",
+     "mr": "ई-केवायसीसह सक्रिय पीएम-किसान नोंदणी",
+     "hi": "ई-केवाईसी के साथ सक्रिय पीएम-किसान पंजीकरण"
+    }
+   ],
+   "apply": [
+    {
+     "url": "https://nsmny.mahait.org",
+     "label": {
+      "en": "Check your status",
+      "mr": "स्थिती तपासा",
+      "hi": "स्थिति जाँचें"
+     }
+    }
+   ],
+   "phone": null,
+   "keywords": "farmer shetkari kisan",
+   "source": "IANS, 9 Dec 2026",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [],
+   "facts": []
+  },
+  {
+   "id": "pk",
+   "title": {
+    "en": "PM-KISAN",
+    "mr": "पीएम-किसान",
+    "hi": "पीएम-किसान"
+   },
+   "group": {
+    "en": "Farmers",
+    "mr": "शेतकरी",
+    "hi": "किसान"
+   },
+   "state": "ALL",
+   "status": {
+    "value": "open"
+   },
+   "benefit": {
+    "en": "₹6,000 a year in three payments",
+    "mr": "वर्षाला तीन हप्त्यांत ₹6,000",
+    "hi": "साल में तीन किस्तों में ₹6,000"
+   },
+   "who": {
+    "en": "Landholding farmer families. Income-tax payers and most serving or retired government staff are excluded.",
+    "mr": "जमीनधारक शेतकरी कुटुंबे. आयकरदाते आणि बहुतांश आजी-माजी सरकारी कर्मचारी अपात्र.",
+    "hi": "ज़मीन वाले किसान परिवार। आयकरदाता और ज़्यादातर सेवारत या सेवानिवृत्त सरकारी कर्मचारी अपात्र।"
+   },
+   "eligibility": {},
+   "finder": {
+    "ask": [],
+    "ticks": [
+     "farmer"
+    ]
+   },
+   "documents": [
+    {
+     "en": "Aadhaar",
+     "mr": "आधार",
+     "hi": "आधार"
+    },
+    {
+     "en": "Land record (7/12)",
+     "mr": "सातबारा उतारा (7/12)",
+     "hi": "भूमि रिकॉर्ड (7/12)"
+    },
+    {
+     "en": "Bank account",
+     "mr": "बँक खाते",
+     "hi": "बैंक खाता"
+    }
+   ],
+   "apply": [
+    {
+     "url": "https://pmkisan.gov.in",
+     "label": {
+      "en": "PM-KISAN portal",
+      "mr": "पीएम-किसान पोर्टल",
+      "hi": "पीएम-किसान पोर्टल"
+     }
+    }
+   ],
+   "phone": null,
+   "keywords": "farmer kisan",
+   "source": "General scheme rules; confirm on the portal",
+   "basis": "unchecked",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://pmkisan.gov.in"
+   ],
+   "facts": [
+    6000
+   ]
+  },
+  {
+   "id": "sc",
+   "title": {
+    "en": "MahaDBT scholarships",
+    "mr": "महाडीबीटी शिष्यवृत्ती",
+    "hi": "महाडीबीटी छात्रवृत्ति"
+   },
+   "group": {
+    "en": "Students",
+    "mr": "विद्यार्थी",
+    "hi": "छात्र"
+   },
+   "state": "MH",
+   "status": {
+    "value": "open"
+   },
+   "benefit": {
+    "en": "Fees and allowances; the amount varies",
+    "mr": "शुल्क आणि भत्ते; रक्कम योजनेनुसार बदलते",
+    "hi": "फ़ीस और भत्ते; राशि योजना के अनुसार अलग होती है"
+   },
+   "who": {
+    "en": "Maharashtra students, mainly after Class 10. Many schemes are for SC, ST, OBC, VJNT, SBC and low-income students, each with its own limit.",
+    "mr": "महाराष्ट्रातील विद्यार्थी, मुख्यतः दहावीनंतर. अनेक योजना SC, ST, OBC, VJNT, SBC आणि कमी उत्पन्न गटातील विद्यार्थ्यांसाठी आहेत; प्रत्येकीची मर्यादा वेगळी आहे.",
+    "hi": "महाराष्ट्र के छात्र, मुख्य रूप से दसवीं के बाद। कई योजनाएँ SC, ST, OBC, VJNT, SBC और कम आय वाले छात्रों के लिए हैं; हर एक की सीमा अलग है।"
+   },
+   "eligibility": {},
+   "finder": {
+    "ask": [],
+    "ticks": [
+     "student"
+    ]
+   },
+   "documents": [
+    {
+     "en": "Mark sheets",
+     "mr": "गुणपत्रिका",
+     "hi": "अंकपत्र"
+    },
+    {
+     "en": "Income and domicile certificates",
+     "mr": "उत्पन्न आणि अधिवास दाखला",
+     "hi": "आय और निवास प्रमाणपत्र"
+    },
+    {
+     "en": "Caste certificate, if it applies",
+     "mr": "लागू असल्यास जात प्रमाणपत्र",
+     "hi": "लागू हो तो जाति प्रमाणपत्र"
+    }
+   ],
+   "apply": [
+    {
+     "url": "https://mahadbt2.maharashtra.gov.in",
+     "label": {
+      "en": "MahaDBT 2.0",
+      "mr": "महाडीबीटी 2.0",
+      "hi": "महाडीबीटी 2.0"
+     }
+    }
+   ],
+   "phone": "022-49150800",
+   "keywords": "student scholarship college school",
+   "source": "Buddy4Study, 2026",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [],
+   "facts": []
+  },
+  {
+   "id": "mv",
+   "title": {
+    "en": "PM Matru Vandana Yojana",
+    "mr": "पीएम मातृ वंदना योजना",
+    "hi": "पीएम मातृ वंदना योजना"
+   },
+   "group": {
+    "en": "Women",
+    "mr": "महिला",
+    "hi": "महिलाएँ"
+   },
+   "state": "ALL",
+   "status": {
+    "value": "open"
+   },
+   "benefit": {
+    "en": "₹5,000 for a first child, ₹6,000 if the second child is a girl",
+    "mr": "पहिल्या अपत्यासाठी ₹5,000; दुसरे अपत्य मुलगी असल्यास ₹6,000",
+    "hi": "पहले बच्चे पर ₹5,000; दूसरा बच्चा बेटी हो तो ₹6,000"
+   },
+   "who": {
+    "en": "Pregnant women and new mothers in listed groups, such as family income below ₹8 lakh a year, BPL or MGNREGA card holders. Register early, as time limits apply.",
+    "mr": "ठरावीक गटांतील गर्भवती महिला आणि नवमाता; उदा. वार्षिक कौटुंबिक उत्पन्न ₹8 लाखांपेक्षा कमी, BPL किंवा मनरेगा कार्डधारक. वेळेची मर्यादा असल्याने लवकर नोंदणी करा.",
+    "hi": "तय समूहों की गर्भवती महिलाएँ और नई माताएँ; जैसे सालाना पारिवारिक आय ₹8 लाख से कम, BPL या मनरेगा कार्डधारक। समय-सीमा है, इसलिए जल्दी पंजीकरण करें।"
+   },
+   "eligibility": {
+    "max_annual_income_inr": 800000
+   },
+   "finder": {
+    "ask": [],
+    "ticks": [
+     "baby"
+    ]
+   },
+   "documents": [
+    {
+     "en": "Aadhaar",
+     "mr": "आधार",
+     "hi": "आधार"
+    },
+    {
+     "en": "Mother and child (MCP) card",
+     "mr": "माता-बाल संरक्षण (MCP) कार्ड",
+     "hi": "मातृ-शिशु सुरक्षा (MCP) कार्ड"
+    },
+    {
+     "en": "Bank account",
+     "mr": "बँक खाते",
+     "hi": "बैंक खाता"
+    }
+   ],
+   "apply": [
+    {
+     "text": {
+      "en": "Your anganwadi or",
+      "mr": "तुमची अंगणवाडी किंवा",
+      "hi": "आपकी आंगनवाड़ी या"
+     }
+    },
+    {
+     "url": "https://pmmvy.wcd.gov.in",
+     "label": {
+      "en": "PMMVY portal",
+      "mr": "PMMVY पोर्टल",
+      "hi": "PMMVY पोर्टल"
+     }
+    }
+   ],
+   "phone": null,
+   "keywords": "pregnant pregnancy baby mother maternity गर्भवती",
+   "source": "myscheme.gov.in, PIB",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://www.myscheme.gov.in/schemes/pmmvy"
+   ],
+   "facts": [
+    6000,
+    800000
+   ]
+  },
+  {
+   "id": "ud",
+   "title": {
+    "en": "Disability ID card (UDID)",
+    "mr": "दिव्यांग ओळखपत्र (UDID)",
+    "hi": "दिव्यांग पहचान पत्र (UDID)"
+   },
+   "group": {
+    "en": "Disability",
+    "mr": "दिव्यांग",
+    "hi": "दिव्यांग"
+   },
+   "state": "ALL",
+   "status": {
+    "value": "open"
+   },
+   "benefit": {
+    "en": "One national ID for claiming disability benefits",
+    "mr": "दिव्यांग लाभांसाठी एकच राष्ट्रीय ओळखपत्र",
+    "hi": "दिव्यांग लाभों के लिए एक राष्ट्रीय पहचान पत्र"
+   },
+   "who": {
+    "en": "People with a listed disability. A medical authority assesses you and issues the certificate and card.",
+    "mr": "यादीतील दिव्यांगत्व असलेल्या व्यक्ती. वैद्यकीय प्राधिकारी तपासणी करून प्रमाणपत्र आणि कार्ड देतात.",
+    "hi": "सूचीबद्ध दिव्यांगता वाले लोग। चिकित्सा प्राधिकारी जाँच करके प्रमाणपत्र और कार्ड देते हैं।"
+   },
+   "eligibility": {},
+   "finder": {
+    "ask": [],
+    "ticks": [
+     "disability"
+    ]
+   },
+   "documents": [
+    {
+     "en": "Aadhaar",
+     "mr": "आधार",
+     "hi": "आधार"
+    },
+    {
+     "en": "Proof of residence",
+     "mr": "रहिवासाचा पुरावा",
+     "hi": "निवास का प्रमाण"
+    },
+    {
+     "en": "Photo and any medical records",
+     "mr": "फोटो आणि वैद्यकीय नोंदी असल्यास",
+     "hi": "फ़ोटो और चिकित्सा रिकॉर्ड, यदि हों"
+    }
+   ],
+   "apply": [
+    {
+     "url": "https://www.swavlambancard.gov.in",
+     "label": {
+      "en": "UDID portal",
+      "mr": "UDID पोर्टल",
+      "hi": "UDID पोर्टल"
+     }
+    }
+   ],
+   "phone": null,
+   "keywords": "disabled handicap divyang apang अपंग",
+   "source": "services.india.gov.in, depwd.gov.in",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://services.india.gov.in/service/detail/apply-for-unique-disability-id-udid-card"
+   ],
+   "facts": []
+  },
+  {
+   "id": "yk",
+   "title": {
+    "en": "Mukhyamantri Yuva Karya Prashikshan Yojana",
+    "mr": "मुख्यमंत्री युवा कार्य प्रशिक्षण योजना",
+    "hi": "मुख्यमंत्री युवा कार्य प्रशिक्षण योजना"
+   },
+   "group": {
+    "en": "Jobs",
+    "mr": "नोकरी",
+    "hi": "नौकरी"
+   },
+   "state": "MH",
+   "status": {
+    "value": "open"
+   },
+   "benefit": {
+    "en": "₹6,000 to ₹10,000 a month while you train at work",
+    "mr": "कामाच्या प्रशिक्षणादरम्यान दरमहा ₹6,000 ते ₹10,000",
+    "hi": "काम के प्रशिक्षण के दौरान हर महीने ₹6,000 से ₹10,000"
+   },
+   "who": {
+    "en": "Maharashtra residents aged 18 to 35 who have passed Class 12 or hold an ITI, diploma or degree. The amount depends on your qualification. Confirm how long the training lasts.",
+    "mr": "१८ ते ३५ वयाचे महाराष्ट्राचे रहिवासी; बारावी उत्तीर्ण किंवा ITI, डिप्लोमा, पदवीधर. रक्कम शिक्षणावर ठरते. प्रशिक्षणाचा कालावधी तपासून घ्या.",
+    "hi": "महाराष्ट्र के 18 से 35 साल के निवासी; बारहवीं पास या ITI, डिप्लोमा, डिग्री धारक। राशि योग्यता पर निर्भर है। प्रशिक्षण की अवधि की पुष्टि करें।"
+   },
+   "eligibility": {
+    "min_age": 18,
+    "max_age": 35
+   },
+   "finder": {
+    "ask": [],
+    "ticks": [
+     "work"
+    ]
+   },
+   "documents": [
+    {
+     "en": "Aadhaar",
+     "mr": "आधार",
+     "hi": "आधार"
+    },
+    {
+     "en": "Mark sheets",
+     "mr": "गुणपत्रिका",
+     "hi": "अंकपत्र"
+    },
+    {
+     "en": "Bank account",
+     "mr": "बँक खाते",
+     "hi": "बैंक खाता"
+    }
+   ],
+   "apply": [
+    {
+     "url": "https://cmykpy.mahaswayam.gov.in",
+     "label": {
+      "en": "Mahaswayam portal",
+      "mr": "महास्वयम पोर्टल",
+      "hi": "महास्वयम पोर्टल"
+     }
+    }
+   ],
+   "phone": null,
+   "keywords": "job internship unemployed ladka bhau stipend naukri नोकरी",
+   "source": "web.umang.gov.in; schemekosh.com, Oct 2026",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://web.umang.gov.in/landing/scheme/detail/mmykpy.html"
+   ],
+   "facts": [
+    6000,
+    8000,
+    10000,
+    18,
+    35
+   ]
+  },
+  {
+   "id": "md",
+   "title": {
+    "en": "PM Mudra loan",
+    "mr": "पीएम मुद्रा कर्ज",
+    "hi": "पीएम मुद्रा लोन"
+   },
+   "group": {
+    "en": "Business",
+    "mr": "व्यवसाय",
+    "hi": "व्यवसाय"
+   },
+   "state": "ALL",
+   "status": {
+    "value": "open"
+   },
+   "benefit": {
+    "en": "Business loan up to ₹10 lakh without collateral",
+    "mr": "तारणाशिवाय ₹10 लाखांपर्यंत व्यवसाय कर्ज",
+    "hi": "बिना गारंटी ₹10 लाख तक का व्यवसाय ऋण"
+   },
+   "who": {
+    "en": "Small non-farm businesses, new or existing. Up to ₹20 lakh only if you have repaid an earlier Tarun loan. This is a loan you must repay with interest.",
+    "mr": "नवे किंवा सुरू असलेले लहान बिगरशेती व्यवसाय. आधीचे तरुण कर्ज फेडले असल्यासच ₹20 लाखांपर्यंत. हे कर्ज आहे; ते व्याजासह फेडावे लागते.",
+    "hi": "नए या चालू छोटे गैर-कृषि व्यवसाय। पहले का तरुण ऋण चुकाया हो तभी ₹20 लाख तक। यह ऋण है; इसे ब्याज सहित चुकाना होता है।"
+   },
+   "eligibility": {},
+   "finder": {
+    "ask": [],
+    "ticks": [
+     "business"
+    ]
+   },
+   "documents": [
+    {
+     "en": "Aadhaar",
+     "mr": "आधार",
+     "hi": "आधार"
+    },
+    {
+     "en": "PAN card",
+     "mr": "पॅन कार्ड",
+     "hi": "पैन कार्ड"
+    },
+    {
+     "en": "Business plan or proof of business",
+     "mr": "व्यवसाय आराखडा किंवा व्यवसायाचा पुरावा",
+     "hi": "व्यवसाय योजना या व्यवसाय का प्रमाण"
+    }
+   ],
+   "apply": [
+    {
+     "text": {
+      "en": "Any bank or",
+      "mr": "कोणतीही बँक किंवा",
+      "hi": "कोई भी बैंक या"
+     }
+    },
+    {
+     "url": "https://www.jansamarth.in",
+     "label": {
+      "en": "Jan Samarth portal",
+      "mr": "जन समर्थ पोर्टल",
+      "hi": "जन समर्थ पोर्टल"
+     }
+    }
+   ],
+   "phone": null,
+   "keywords": "loan business shop karj कर्ज लोन dukan",
+   "source": "PIB, Oct 2024 and Apr 2026",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [],
+   "facts": []
+  },
+  {
+   "id": "cm",
+   "title": {
+    "en": "CM Employment Generation Programme (CMEGP)",
+    "mr": "मुख्यमंत्री रोजगार निर्मिती कार्यक्रम (CMEGP)",
+    "hi": "मुख्यमंत्री रोज़गार सृजन कार्यक्रम (CMEGP)"
+   },
+   "group": {
+    "en": "Business",
+    "mr": "व्यवसाय",
+    "hi": "व्यवसाय"
+   },
+   "state": "MH",
+   "status": {
+    "value": "open"
+   },
+   "benefit": {
+    "en": "Subsidy of 15% to 35% on a bank loan for a new business",
+    "mr": "नव्या व्यवसायाच्या बँक कर्जावर 15% ते 35% अनुदान",
+    "hi": "नए व्यवसाय के बैंक ऋण पर 15% से 35% सब्सिडी"
+   },
+   "who": {
+    "en": "Maharashtra residents aged 18 to 45, with 5 more years for women, SC, ST, ex-servicemen and people with disabilities. New units only.",
+    "mr": "१८ ते ४५ वयाचे महाराष्ट्राचे रहिवासी; महिला, SC, ST, माजी सैनिक आणि दिव्यांगांना ५ वर्षांची सवलत. फक्त नवीन व्यवसाय.",
+    "hi": "महाराष्ट्र के 18 से 45 साल के निवासी; महिलाओं, SC, ST, पूर्व सैनिकों और दिव्यांगों को 5 साल की छूट। केवल नए व्यवसाय।"
+   },
+   "eligibility": {
+    "min_age": 18,
+    "max_age": 50
+   },
+   "finder": {
+    "ask": [],
+    "ticks": [
+     "business"
+    ]
+   },
+   "documents": [
+    {
+     "en": "Aadhaar",
+     "mr": "आधार",
+     "hi": "आधार"
+    },
+    {
+     "en": "PAN card",
+     "mr": "पॅन कार्ड",
+     "hi": "पैन कार्ड"
+    },
+    {
+     "en": "Domicile certificate",
+     "mr": "अधिवास प्रमाणपत्र",
+     "hi": "निवास प्रमाणपत्र"
+    },
+    {
+     "en": "Project report",
+     "mr": "प्रकल्प अहवाल",
+     "hi": "परियोजना रिपोर्ट"
+    }
+   ],
+   "apply": [
+    {
+     "url": "https://maha-cmegp.gov.in",
+     "label": {
+      "en": "CMEGP portal",
+      "mr": "CMEGP पोर्टल",
+      "hi": "CMEGP पोर्टल"
+     }
+    }
+   ],
+   "phone": null,
+   "keywords": "loan business subsidy startup udyog उद्योग",
+   "source": "maitri.maharashtra.gov.in",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://maitri.maharashtra.gov.in/about-us/department-initiative/cmegpchief-minister-employment-generation-programme-cmegp/"
+   ],
+   "facts": [
+    18,
+    45
+   ]
+  },
+  {
+   "id": "vk",
+   "title": {
+    "en": "PM Vishwakarma",
+    "mr": "पीएम विश्वकर्मा",
+    "hi": "पीएम विश्वकर्मा"
+   },
+   "group": {
+    "en": "Business",
+    "mr": "व्यवसाय",
+    "hi": "व्यवसाय"
+   },
+   "state": "ALL",
+   "status": {
+    "value": "unclear",
+    "tag": {
+     "en": "Check if open",
+     "mr": "सुरू आहे का तपासा",
+     "hi": "चालू है या नहीं, जाँचें"
+    },
+    "note": {
+     "en": "The 30 lakh registration target has been met. Ask the service centre whether new applications are still accepted.",
+     "mr": "३० लाख नोंदणीचे उद्दिष्ट पूर्ण झाले आहे. नवीन अर्ज स्वीकारले जातात का, ते सेवा केंद्रात विचारा.",
+     "hi": "30 लाख पंजीकरण का लक्ष्य पूरा हो चुका है। नए आवेदन लिए जा रहे हैं या नहीं, सेवा केंद्र पर पूछें।"
+    }
+   },
+   "benefit": {
+    "en": "Training, up to ₹15,000 for tools and loans up to ₹3 lakh at 5%",
+    "mr": "प्रशिक्षण, अवजारांसाठी ₹15,000 पर्यंत आणि 5% व्याजाने ₹3 लाखांपर्यंत कर्ज",
+    "hi": "प्रशिक्षण, औज़ारों के लिए ₹15,000 तक और 5% ब्याज पर ₹3 लाख तक ऋण"
+   },
+   "who": {
+    "en": "Self-employed artisans aged 18 or over in one of 18 traditional trades, such as carpenter, tailor, potter, barber or mason.",
+    "mr": "१८ वर्षांवरील स्वयंरोजगारी कारागीर; १८ पारंपरिक व्यवसायांपैकी एक, जसे सुतार, शिंपी, कुंभार, न्हावी किंवा गवंडी.",
+    "hi": "18 साल या उससे अधिक के स्वरोज़गार कारीगर; 18 पारंपरिक कामों में से एक, जैसे बढ़ई, दर्ज़ी, कुम्हार, नाई या राजमिस्त्री।"
+   },
+   "eligibility": {
+    "min_age": 18
+   },
+   "finder": {
+    "ask": [],
+    "ticks": [
+     "business"
+    ]
+   },
+   "documents": [
+    {
+     "en": "Aadhaar",
+     "mr": "आधार",
+     "hi": "आधार"
+    },
+    {
+     "en": "Aadhaar-linked mobile number",
+     "mr": "आधारशी जोडलेला मोबाइल क्रमांक",
+     "hi": "आधार से जुड़ा मोबाइल नंबर"
+    },
+    {
+     "en": "Bank account",
+     "mr": "बँक खाते",
+     "hi": "बैंक खाता"
+    }
+   ],
+   "apply": [
+    {
+     "text": {
+      "en": "Common Service Centre. See the",
+      "mr": "सामान्य सेवा केंद्र (CSC). तसेच पहा:",
+      "hi": "कॉमन सर्विस सेंटर (CSC)। यह भी देखें:"
+     }
+    },
+    {
+     "url": "https://pmvishwakarma.gov.in",
+     "label": {
+      "en": "PM Vishwakarma portal",
+      "mr": "पीएम विश्वकर्मा पोर्टल",
+      "hi": "पीएम विश्वकर्मा पोर्टल"
+     }
+    }
+   ],
+   "phone": "17923",
+   "keywords": "artisan carpenter tailor barber potter mason sutar shimpi",
+   "source": "RTI Wiki citing PIB, Sept 2026",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [],
+   "facts": []
+  },
+  {
+   "id": "sv",
+   "title": {
+    "en": "PM SVANidhi",
+    "mr": "पीएम स्वनिधी",
+    "hi": "पीएम स्वनिधि"
+   },
+   "group": {
+    "en": "Business",
+    "mr": "व्यवसाय",
+    "hi": "व्यवसाय"
+   },
+   "state": "ALL",
+   "status": {
+    "value": "open"
+   },
+   "benefit": {
+    "en": "Loans of ₹15,000, then ₹25,000 and ₹50,000, without collateral",
+    "mr": "तारणाशिवाय ₹15,000, नंतर ₹25,000 आणि ₹50,000 कर्ज",
+    "hi": "बिना गारंटी ₹15,000, फिर ₹25,000 और ₹50,000 का ऋण"
+   },
+   "who": {
+    "en": "Street vendors in cities and nearby areas with a vending certificate, ID or recommendation letter from the municipality. You get the next loan after repaying the last.",
+    "mr": "शहर आणि जवळच्या भागातील फेरीवाले; महापालिकेचे विक्री प्रमाणपत्र, ओळखपत्र किंवा शिफारसपत्र हवे. आधीचे कर्ज फेडल्यावर पुढचे मिळते.",
+    "hi": "शहर और आसपास के रेहड़ी-पटरी विक्रेता; नगर निगम का विक्रय प्रमाणपत्र, पहचान पत्र या सिफ़ारिश पत्र चाहिए। पिछला ऋण चुकाने पर अगला मिलता है।"
+   },
+   "eligibility": {},
+   "finder": {
+    "ask": [],
+    "ticks": [
+     "business"
+    ]
+   },
+   "documents": [
+    {
+     "en": "Aadhaar",
+     "mr": "आधार",
+     "hi": "आधार"
+    },
+    {
+     "en": "Vending certificate or recommendation letter",
+     "mr": "विक्री प्रमाणपत्र किंवा शिफारसपत्र",
+     "hi": "विक्रय प्रमाणपत्र या सिफ़ारिश पत्र"
+    },
+    {
+     "en": "Bank account",
+     "mr": "बँक खाते",
+     "hi": "बैंक खाता"
+    }
+   ],
+   "apply": [
+    {
+     "url": "https://pmsvanidhi.mohua.gov.in",
+     "label": {
+      "en": "PM SVANidhi portal",
+      "mr": "पीएम स्वनिधी पोर्टल",
+      "hi": "पीएम स्वनिधि पोर्टल"
+     }
+    }
+   ],
+   "phone": null,
+   "keywords": "street vendor hawker loan feriwala फेरीवाला thela",
+   "source": "mohua.gov.in, PIB, 2026",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [],
+   "facts": []
+  },
+  {
+   "id": "sbm",
+   "title": {
+    "en": "Accident insurance (PMSBY)",
+    "mr": "अपघात विमा (PMSBY)",
+    "hi": "दुर्घटना बीमा (PMSBY)"
+   },
+   "group": {
+    "en": "Insurance and pension",
+    "mr": "विमा आणि पेन्शन",
+    "hi": "बीमा और पेंशन"
+   },
+   "state": "ALL",
+   "status": {
+    "value": "open"
+   },
+   "benefit": {
+    "en": "Up to ₹2 lakh accident cover for ₹20 a year",
+    "mr": "वर्षाला ₹20 मध्ये ₹2 लाखांपर्यंत अपघात विमा",
+    "hi": "साल में ₹20 में ₹2 लाख तक दुर्घटना बीमा"
+   },
+   "who": {
+    "en": "Anyone aged 18 to 70 with a bank or post office account. It covers accidents, not illness.",
+    "mr": "बँक किंवा टपाल खाते असलेली १८ ते ७० वयाची कोणतीही व्यक्ती. यात अपघात येतात, आजार नाही.",
+    "hi": "बैंक या डाकघर खाता रखने वाला 18 से 70 साल का कोई भी व्यक्ति। इसमें दुर्घटना आती है, बीमारी नहीं।"
+   },
+   "eligibility": {
+    "min_age": 18,
+    "max_age": 70
+   },
+   "finder": {
+    "ask": [
+     "age"
+    ],
+    "ticks": []
+   },
+   "documents": [
+    {
+     "en": "Aadhaar",
+     "mr": "आधार",
+     "hi": "आधार"
+    },
+    {
+     "en": "Bank account",
+     "mr": "बँक खाते",
+     "hi": "बैंक खाता"
+    }
+   ],
+   "apply": [
+    {
+     "text": {
+      "en": "Your bank or post office. See",
+      "mr": "तुमची बँक किंवा टपाल कार्यालय. तसेच पहा:",
+      "hi": "आपका बैंक या डाकघर। यह भी देखें:"
+     }
+    },
+    {
+     "url": "https://www.jansuraksha.gov.in",
+     "label": {
+      "en": "Jan Suraksha",
+      "mr": "जन सुरक्षा",
+      "hi": "जन सुरक्षा"
+     }
+    }
+   ],
+   "phone": null,
+   "keywords": "insurance accident vima bima विमा बीमा",
+   "source": "PIB, 2026",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251"
+   ],
+   "facts": [
+    18,
+    70
+   ]
+  },
+  {
+   "id": "jb",
+   "title": {
+    "en": "Life insurance (PMJJBY)",
+    "mr": "जीवन विमा (PMJJBY)",
+    "hi": "जीवन बीमा (PMJJBY)"
+   },
+   "group": {
+    "en": "Insurance and pension",
+    "mr": "विमा आणि पेन्शन",
+    "hi": "बीमा और पेंशन"
+   },
+   "state": "ALL",
+   "status": {
+    "value": "open"
+   },
+   "benefit": {
+    "en": "₹2 lakh life cover for ₹436 a year",
+    "mr": "वर्षाला ₹436 मध्ये ₹2 लाखांचा जीवन विमा",
+    "hi": "साल में ₹436 में ₹2 लाख का जीवन बीमा"
+   },
+   "who": {
+    "en": "Anyone aged 18 to 50 with a bank or post office account. Your family is paid if you die from any cause, subject to the scheme’s conditions.",
+    "mr": "बँक किंवा टपाल खाते असलेली १८ ते ५० वयाची कोणतीही व्यक्ती. कोणत्याही कारणाने मृत्यू झाल्यास योजनेच्या अटींनुसार कुटुंबाला रक्कम मिळते.",
+    "hi": "बैंक या डाकघर खाता रखने वाला 18 से 50 साल का कोई भी व्यक्ति। किसी भी कारण से मृत्यु होने पर योजना की शर्तों के अनुसार परिवार को राशि मिलती है।"
+   },
+   "eligibility": {
+    "min_age": 18,
+    "max_age": 50
+   },
+   "finder": {
+    "ask": [
+     "age"
+    ],
+    "ticks": []
+   },
+   "documents": [
+    {
+     "en": "Aadhaar",
+     "mr": "आधार",
+     "hi": "आधार"
+    },
+    {
+     "en": "Bank account",
+     "mr": "बँक खाते",
+     "hi": "बैंक खाता"
+    }
+   ],
+   "apply": [
+    {
+     "text": {
+      "en": "Your bank or post office. See",
+      "mr": "तुमची बँक किंवा टपाल कार्यालय. तसेच पहा:",
+      "hi": "आपका बैंक या डाकघर। यह भी देखें:"
+     }
+    },
+    {
+     "url": "https://www.jansuraksha.gov.in",
+     "label": {
+      "en": "Jan Suraksha",
+      "mr": "जन सुरक्षा",
+      "hi": "जन सुरक्षा"
+     }
+    }
+   ],
+   "phone": null,
+   "keywords": "insurance life vima bima विमा बीमा",
+   "source": "PIB, May 2026",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [
+    "https://financialservices.gov.in/pmjjby"
+   ],
+   "facts": [
+    18,
+    50
+   ]
+  },
+  {
+   "id": "ap",
+   "title": {
+    "en": "Atal Pension Yojana",
+    "mr": "अटल पेन्शन योजना",
+    "hi": "अटल पेंशन योजना"
+   },
+   "group": {
+    "en": "Insurance and pension",
+    "mr": "विमा आणि पेन्शन",
+    "hi": "बीमा और पेंशन"
+   },
+   "state": "ALL",
+   "status": {
+    "value": "open"
+   },
+   "benefit": {
+    "en": "₹1,000 to ₹5,000 a month after age 60",
+    "mr": "६० वर्षांनंतर दरमहा ₹1,000 ते ₹5,000",
+    "hi": "60 साल के बाद हर महीने ₹1,000 से ₹5,000"
+   },
+   "who": {
+    "en": "People aged 18 to 40 with a savings account who have never paid income tax. You pay in monthly until 60; joining younger costs less.",
+    "mr": "१८ ते ४० वयाच्या, बचत खाते असलेल्या आणि कधीही आयकर न भरलेल्या व्यक्ती. ६० वर्षांपर्यंत नियमित रक्कम भरावी लागते; लवकर सुरू केल्यास हप्ता कमी असतो.",
+    "hi": "18 से 40 साल के, बचत खाता रखने वाले लोग जिन्होंने कभी आयकर नहीं दिया। 60 साल तक नियमित राशि भरनी होती है; जल्दी जुड़ने पर किस्त कम होती है।"
+   },
+   "eligibility": {
+    "min_age": 18,
+    "max_age": 40
+   },
+   "finder": {
+    "ask": [
+     "age"
+    ],
+    "ticks": []
+   },
+   "documents": [
+    {
+     "en": "Aadhaar",
+     "mr": "आधार",
+     "hi": "आधार"
+    },
+    {
+     "en": "Bank account",
+     "mr": "बँक खाते",
+     "hi": "बैंक खाता"
+    }
+   ],
+   "apply": [
+    {
+     "text": {
+      "en": "Your bank or post office. See",
+      "mr": "तुमची बँक किंवा टपाल कार्यालय. तसेच पहा:",
+      "hi": "आपका बैंक या डाकघर। यह भी देखें:"
+     }
+    },
+    {
+     "url": "https://www.jansuraksha.gov.in",
+     "label": {
+      "en": "Jan Suraksha",
+      "mr": "जन सुरक्षा",
+      "hi": "जन सुरक्षा"
+     }
+    }
+   ],
+   "phone": null,
+   "keywords": "pension retirement पेन्शन पेंशन",
+   "source": "PIB, May 2026; Business Standard",
+   "basis": "secondary",
+   "checked_on": "2026-12-31",
+   "watch": [],
+   "facts": []
+  }
+ ]
+}

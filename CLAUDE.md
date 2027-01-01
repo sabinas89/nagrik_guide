@@ -1,0 +1,42 @@
+# Nagrik Guide
+
+An independent, non-government website that helps people in Nagpur, India find government schemes, file complaints and reach public services, in Marathi, Hindi and English. The order of importance is schemes, then complaints, then places. Domain: nagrikguide.in (nagrikguide.com was bought only to protect the name). Host: GitHub Pages.
+
+## Rules
+
+1. Never invent or "correct" a scheme amount, eligibility rule, deadline, phone number or link. Show the official source and the old and new values, then wait for approval.
+2. Update `checked_on` only when the owner says they have confirmed that entry.
+3. Every user-facing text needs English, Marathi and Hindi. List new translations for human review.
+4. Say "worth checking", never "you are eligible".
+5. Finder answers stay in the browser: no storage, logging or sending.
+6. Keep "not a government website" visible. Use no government logos.
+7. Running costs stay at zero, apart from the domain. Ask before adding any dependency, framework or paid service.
+8. Ask before you commit, push or change anything on GitHub.
+9. A blocked site (such as a 403) means "could not check", not "broken".
+
+Not now: Astro, a database, logins, other cities, address lookup, an AI update agent.
+
+## Commands
+
+```
+python3 tools/check.py --validate                          # check the data, offline
+python3 -m unittest discover -s tools -p "test_*.py"       # run the tests
+python3 -m http.server 8000 --directory site               # view at http://localhost:8000
+python3 tools/check.py                                     # links and facts; writes checks/report.md, run from India
+```
+
+Plain HTML, CSS and JavaScript: no build step and no packages. Python 3.9+ with the standard library only.
+
+## Files
+
+| Path | What it holds |
+|---|---|
+| `site/index.html` | The page: layout, styles and script |
+| `site/lang.js` | Page text in English, Marathi and Hindi (`ROWS`), and languages per state |
+| `site/config.js` | Report-form link and the number of days before an entry counts as old |
+| `site/data/schemes.json` | Schemes |
+| `site/data/grievances.json` | Problems and who handles them |
+| `tools/check.py` | Validates the data and checks links and facts. It only reports and never edits the site |
+| `tools/test_check.py` | Tests for the checker |
+| `.github/workflows/deploy.yml` | Validates and tests every push; publishes `site/` to Pages from `main` |
+| `checks/` | Local results of link checks; not committed |
