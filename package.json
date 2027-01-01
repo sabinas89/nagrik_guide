@@ -1,0 +1,9 @@
+{
+  "name": "nagrik-guide-tests",
+  "private": true,
+  "description": "Test-only tools. Nothing here is published on the site.",
+  "license": "GPL-3.0-only",
+  "devDependencies": {
+    "axe-core": "4.14.1"
+  }
+}

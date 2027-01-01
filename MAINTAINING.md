@@ -33,7 +33,18 @@ Then open http://localhost:8000. Opening `index.html` directly will not work, be
 python3 tools/coverage_check.py
 ```
 
-It runs every test and fails if `tools/check.py` or `site/logic.js` has less than 95% of its lines tested. GitHub runs the same command on every push. It needs Python 3.9+ and Node 20+, with nothing to install.
+It runs every test, including the translation checks, and fails if `tools/check.py`, `tools/build.py` or `site/logic.js` has less than 95% of its lines tested. It needs Python 3.9+ and Node 20+, with nothing to install.
+
+Accessibility, keyboard and language tests run in Chrome:
+
+```
+npm ci
+python3 tools/browser_check.py
+```
+
+`npm ci` installs axe-core, a free accessibility checker, for testing only; it is never part of the site. The tests check the main page in all three languages, a scheme page and a problem page, on a phone (390px and 320px wide) and a desktop, in light and dark mode. They also use the keyboard alone, and check that Marathi and Hindi pages show no English that has a translation.
+
+GitHub runs all of these on every push. If any fails, the live site stays as it was.
 
 ## Change the content
 

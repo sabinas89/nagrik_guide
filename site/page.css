@@ -1,5 +1,5 @@
 /* Style for the pages tools/build.py makes for each scheme and problem. Same colours as index.html. */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1d130c);--ink:light-dark(#2b1608,#fbeee2);--soft:light-dark(#fff0dc,#2f1f13);--line:light-dark(#eccfa9,#59402b);--mute:light-dark(#6b4c35,#d0b299);--or:light-dark(#ff9320,#c85c00);--link:light-dark(#a33c00,#ffb066);--leaf:light-dark(#17552f,#1b4a2c)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d130c);--ink:light-dark(#2b1608,#fbeee2);--soft:light-dark(#fff0dc,#2f1f13);--line:light-dark(#eccfa9,#59402b);--mute:light-dark(#6b4c35,#d0b299);--or:light-dark(#ff9320,#a04900);--link:light-dark(#a33c00,#ffb066);--leaf:light-dark(#17552f,#1b4a2c)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,"Noto Sans Devanagari",system-ui,sans-serif}
 h1,h2{font-family:"Baloo 2",Mukta,sans-serif;line-height:1.15;margin:0}

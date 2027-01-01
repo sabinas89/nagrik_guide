@@ -25,12 +25,15 @@ python3 tools/check.py --validate                          # check the data, off
 python3 tools/coverage_check.py                            # all tests, plus coverage (must stay at or above 95%)
 python3 -m unittest discover -s tools -p "test_*.py"       # Python tests only
 node --test tools/test_logic.js                            # JavaScript tests only
+npm ci && python3 tools/browser_check.py                   # accessibility (axe-core), keyboard and language tests in Chrome
 python3 -m http.server 8000 --directory site               # view at http://localhost:8000 (no build needed)
 python3 tools/build.py                                     # build the published site into _site/
 python3 tools/check.py                                     # links and facts; writes checks/report.md, run from India
 ```
 
-Plain HTML, CSS and JavaScript, no packages. `site/` works as it is; the GitHub workflow also runs `tools/build.py`, which writes `_site/` with a page per scheme and problem in each language, a sitemap and robots.txt, for search engines. Python 3.9+ with the standard library only; Node 20+ only for tests, with its built-in test runner.
+Plain HTML, CSS and JavaScript, no packages. `site/` works as it is; the GitHub workflow also runs `tools/build.py`, which writes `_site/` with a page per scheme and problem in each language, a sitemap and robots.txt, for search engines. Python 3.9+ with the standard library only; Node 20+ and Chrome only for tests. The only package is axe-core, for tests, pinned in package-lock.json.
+
+Localisation and accessibility: `tools/test_l10n.py` fails when page text lacks a Marathi or Hindi translation, when a translation is still English, or when a lang.js row is unused. `tools/browser_check.py` runs axe-core (WCAG 2.2 AA and best practice) on phone (390px), desktop and 320px views, in light and dark mode, plus keyboard and on-screen language checks. Both must pass before anything is published.
 
 Tests: keep line coverage of `tools/check.py`, `tools/build.py` and `site/logic.js` at 95% or more. Put page decisions (what to show, match or translate) in `site/logic.js` with tests, and keep `index.html` to drawing the page.
 
@@ -50,6 +53,9 @@ Tests: keep line coverage of `tools/check.py`, `tools/build.py` and `site/logic.
 | `tools/test_logic.js` | Tests for `site/logic.js` |
 | `tools/build.py` | Builds `_site/`: language home pages (/en/, /mr/, /hi/), a page per scheme and problem in each language, sitemap.xml, robots.txt. Never edits `site/` |
 | `tools/test_build.py` | Tests for the build |
+| `tools/test_l10n.py` | Localisation tests: every text in three languages, none left in English |
+| `tools/browser_check.py`, `tools/browser_tests.mjs` | Accessibility, keyboard and language tests in headless Chrome, phone and desktop |
+| `package.json`, `package-lock.json` | Test-only tools (axe-core). Nothing from them is published |
 | `site/page.css` | Style of the built scheme and problem pages |
 | `tools/coverage_check.py` | Runs all tests and fails below 95% line coverage, using only built-in tools |
 | `.github/workflows/deploy.yml` | Validates and tests every push; publishes `site/` to Pages from `main` |

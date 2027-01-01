@@ -172,8 +172,8 @@ def item_page(kind, x, lang, ctx):
     nav = "".join(f'<a href="{rel}{alts[l]}" lang="{l}" hreflang="{l}"' + (' aria-current="page"' if l == lang else "") + f">{NAMES[l]}</a>" for l in LANGS)
     page = (f'<!DOCTYPE html>\n<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
             + head(lang, base, alts[lang], alts, title, desc, rel, alts["en"]) + f"\n{FONTS}\n<link rel=\"stylesheet\" href=\"{rel}page.css\">\n</head><body>\n"
-            + f'<header class="top pad"><a class="home" href="{rel}{lang}/">{esc(tr(D, lang, "Nagrik Guide"))}</a><nav class="langs" aria-label="Language / भाषा">{nav}</nav></header>\n'
-            + tr_html(ctx["notice"], D, lang) + f'\n<main class="pad"><p class="crumb"><a href="{rel}{lang}/#{tab}">{esc(tr(D, lang, back))}</a></p>\n'
+            + f'<header><div class="top pad"><a class="home" href="{rel}{lang}/">{esc(tr(D, lang, "Nagrik Guide"))}</a><nav class="langs" aria-label="Language / भाषा">{nav}</nav></div>\n'
+            + tr_html(ctx["notice"], D, lang) + f'</header>\n<main class="pad"><p class="crumb"><a href="{rel}{lang}/#{tab}">{esc(tr(D, lang, back))}</a></p>\n'
             + f'<h1>{T(x["title"])}</h1>\n' + "\n".join(b for b in body if b) + "\n</main>\n" + tr_html(ctx["footer"], D, lang) + "\n</body></html>\n")
     return alts[lang], page
 

@@ -6,7 +6,7 @@
 <meta name="claude:search" content="An unofficial guide to public services in Nagpur, India. People answer a few questions to see government schemes that may suit them, then find who handles local problems such as potholes, water or power cuts, with helplines, official links and hospitals. Bright orange page with an illustrated orange branch. Switches between Marathi, Hindi and English. A civic directory or citizen help portal.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Mukta:wght@400;600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1d130c);--ink:light-dark(#2b1608,#fbeee2);--soft:light-dark(#fff0dc,#2f1f13);--line:light-dark(#eccfa9,#59402b);--mute:light-dark(#6b4c35,#d0b299);--or:light-dark(#ff9320,#c85c00);--link:light-dark(#a33c00,#ffb066);--leaf:light-dark(#17552f,#1b4a2c)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d130c);--ink:light-dark(#2b1608,#fbeee2);--soft:light-dark(#fff0dc,#2f1f13);--line:light-dark(#eccfa9,#59402b);--mute:light-dark(#6b4c35,#d0b299);--or:light-dark(#ff9320,#a04900);--link:light-dark(#a33c00,#ffb066);--leaf:light-dark(#17552f,#1b4a2c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
@@ -36,7 +36,7 @@ button,summary,input,a{-webkit-tap-highlight-color:transparent}:focus-visible{ou
 .un{background:var(--ink);color:var(--bg);font-size:15px;padding-block:10px}.un p{max-width:none}.un a{color:inherit}
 @media(max-width:760px){.art{opacity:1;width:62%;right:-90px;top:-10px;height:250px}#lg{margin-top:120px}.hero h1{margin-top:18px}}
 </style>
-<header class="band hero">
+<header><div class="band hero">
 <svg class="art" viewBox="0 0 500 480" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
 <defs><linearGradient id="o" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc13d"/><stop offset="1" stop-color="#f26a00"/></linearGradient><clipPath id="c1"><circle cx="330" cy="280" r="130"/></clipPath><clipPath id="c2"><circle cx="165" cy="205" r="88"/></clipPath></defs>
 <path d="M520 20C400 40 300 70 190 118" fill="none" stroke="#5c3010" stroke-width="13" stroke-linecap="round"/><path d="M352 66q-26 40-22 92" fill="none" stroke="#5c3010" stroke-width="8"/>
@@ -47,8 +47,8 @@ button,summary,input,a{-webkit-tap-highlight-color:transparent}:focus-visible{ou
 <path d="M165 121q14-12 25-4" stroke="#5c3010" stroke-width="7" fill="none"/></svg>
 <div class="in"><div id="lg" role="group" aria-label="Language / भाषा"></div><h1>Nagrik Guide</h1><p>See which government schemes may suit you. Then find who fixes local problems and where to go.</p>
 <label for="q">Search for a problem, place or scheme</label><input id="q" type="search" autocomplete="off" placeholder="Try pothole, पाणी, pension"><div id="hits" aria-live="polite"></div></div>
-</header>
-<div class="band un"><p>This is an independent guide, not a government website. It never asks for Aadhaar, OTPs or payment. Last updated 31 December 2026; confirm details on the official site.</p></div>
+</div>
+<div class="band un"><p>This is an independent guide, not a government website. It never asks for Aadhaar, OTPs or payment. Last updated 31 December 2026; confirm details on the official site.</p></div></header>
 <style>
 .tabs{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:8px max(16px,calc((100vw - 1180px)/2),5vw);background:var(--bg);border-bottom:2px solid var(--ink)}
 .tabs button{font:700 17px/1.2 Mukta,"Noto Sans Devanagari",sans-serif;min-height:48px;padding:6px 10px;border:1.5px solid var(--ink);border-radius:10px;background:transparent;color:var(--ink);cursor:pointer}
@@ -56,6 +56,7 @@ button,summary,input,a{-webkit-tap-highlight-color:transparent}:focus-visible{ou
 html{scroll-padding-top:84px}[role=tabpanel][hidden],.loading [role=tabpanel]:not(#schemes){display:none}
 @media(max-width:640px){.tabs{grid-template-columns:1fr 1fr}html{scroll-padding-top:136px}}
 </style>
+<main>
 <div class="tabs" id="tabs" role="tablist"><button role="tab" id="t-schemes" aria-controls="schemes" aria-selected="true">Schemes</button><button role="tab" id="t-problems" aria-controls="problems" aria-selected="false" tabindex="-1">Report a problem</button><button role="tab" id="t-facilities" aria-controls="facilities" aria-selected="false" tabindex="-1">Hospitals and services</button><button role="tab" id="t-helplines" aria-controls="helplines" aria-selected="false" tabindex="-1">Helplines</button></div>
 
 <style>
@@ -70,7 +71,7 @@ summary span{display:block;color:var(--mute);font-size:15px;margin-top:3px}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0;margin:26px 0 0;padding:0;list-style:none;background:var(--leaf);color:#fff;border-radius:18px;overflow:hidden}
 .steps li{padding:22px;border-right:1px solid #ffffff40;border-bottom:1px solid #ffffff40}.steps p{margin-top:6px}.steps a{color:#ffd08f}
 </style>
-<main>
+
 <style>.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.chips button{font:600 16px Mukta,sans-serif;min-height:44px;padding:6px 16px;border-radius:22px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}.chips [aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .tag{display:inline-block;background:#8f1d14;color:#fff;border-radius:6px;padding:1px 8px;font-size:14px;font-weight:700;margin-top:6px}
 .big{font:700 25px/1.1 "Baloo 2",sans-serif;color:var(--link)}</style>
