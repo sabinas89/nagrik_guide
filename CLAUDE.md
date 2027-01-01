@@ -40,3 +40,5 @@ Plain HTML, CSS and JavaScript: no build step and no packages. Python 3.9+ with 
 | `tools/test_check.py` | Tests for the checker |
 | `.github/workflows/deploy.yml` | Validates and tests every push; publishes `site/` to Pages from `main` |
 | `checks/` | Local results of link checks; not committed |
+| `README.md` | For visitors: what the site is for. Keep technical details out of it |
+| `MAINTAINING.md` | For maintainers: previewing, editing content, link checks, the report form |

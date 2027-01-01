@@ -1,0 +1,49 @@
+# Maintaining Nagrik Guide
+
+Notes for whoever keeps the site up to date. Visitors should read [README.md](README.md).
+
+## Publishing
+
+Every push to `main` is checked first. If a required field, source or translation is missing, or a test fails, the live site stays as it was. Only the `site/` folder is published.
+
+## Try it on your computer
+
+```
+python3 -m http.server 8000 --directory site
+```
+
+Then open http://localhost:8000. Opening `index.html` directly will not work, because browsers block it from loading the data files.
+
+## Change the content
+
+| File | What it holds |
+|---|---|
+| `site/data/schemes.json` | Schemes |
+| `site/data/grievances.json` | Problems, who handles them and how to reach them |
+| `site/lang.js` | Buttons, headings, hospitals and other page text in three languages |
+| `site/config.js` | Report form link and how soon an entry is marked as old |
+
+After you confirm an entry on the official site, set its `checked_on` to that day.
+
+## Check the links and facts
+
+Run this about once a week from a computer in India:
+
+```
+python3 tools/check.py
+```
+
+It writes `checks/report.md` with three lists: urgent, please review, and could not check. **It never edits the site.** You decide what changes. Keep the `checks` folder, because each run is compared with the last one.
+
+It cannot read every site. Some pages need a browser to show their text, and those are listed under "Could not check".
+
+## Let readers report mistakes
+
+Make a Google Form with one question for the entry's id and one for what is wrong. Use **Get pre-filled link**, type `%ID%` as the id, and paste the link into `REPORT_URL` in `site/config.js`. If Google changes `%ID%` to `%25ID%25` in the link, change it back. Ask readers not to enter Aadhaar numbers or other personal details.
+
+## Before you share the site
+
+- Ask fluent Marathi and Hindi speakers to read every entry.
+- Confirm each scheme on its official website. Many entries were checked against news or guide sites, as their `source` shows.
+- Call each phone number once.
+- Open every link from inside India.
